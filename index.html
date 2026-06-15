@@ -1,0 +1,1898 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Karnali Yaks | Unified Official Site</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,100..900;1,100..900&family=Hanken+Grotesk:wght@100..900&family=JetBrains+Mono:wght@100..900&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#003062",
+                        "on-tertiary-fixed": "#001e2f",
+                        "surface-container-lowest": "#060e20",
+                        "on-primary-container": "#96bdff",
+                        "secondary-container": "#e4ae00",
+                        "outline-variant": "#424751",
+                        "error-container": "#93000a",
+                        "outline": "#8c919c",
+                        "primary-fixed-dim": "#a8c8ff",
+                        "on-secondary-fixed": "#251a00",
+                        "tertiary-container": "#005175",
+                        "primary-fixed": "#d6e3ff",
+                        "on-primary-fixed-variant": "#00468a",
+                        "tertiary-fixed": "#c9e6ff",
+                        "error": "#ffb4ab",
+                        "primary": "#a8c8ff",
+                        "inverse-primary": "#255ea7",
+                        "secondary-fixed-dim": "#f7be1d",
+                        "surface-container-high": "#222a3d",
+                        "on-tertiary-fixed-variant": "#004c6e",
+                        "tertiary-fixed-dim": "#89ceff",
+                        "primary-container": "#004b93",
+                        "on-background": "#dae2fd",
+                        "on-surface-variant": "#c2c6d2",
+                        "inverse-on-surface": "#283044",
+                        "surface-container": "#171f33",
+                        "inverse-surface": "#dae2fd",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#ffca45",
+                        "surface-bright": "#31394d",
+                        "on-secondary": "#3f2e00",
+                        "on-primary-fixed": "#001b3c",
+                        "surface-variant": "#2d3449",
+                        "surface-container-highest": "#2d3449",
+                        "surface-tint": "#a8c8ff",
+                        "surface-container-low": "#131b2e",
+                        "on-error": "#690005",
+                        "on-secondary-fixed-variant": "#5a4300",
+                        "surface-dim": "#0b1326",
+                        "tertiary": "#89ceff",
+                        "on-tertiary-container": "#6cc5ff",
+                        "surface": "#0b1326",
+                        "on-tertiary": "#00344d",
+                        "secondary-fixed": "#ffdf9a",
+                        "on-secondary-container": "#5b4400",
+                        "on-surface": "#dae2fd",
+                        "background": "#0b1326"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "unit": "4px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "margin-desktop": "48px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Anybody"],
+                        "label-sm": ["JetBrains Mono"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Anybody"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg-mobile": ["Anybody"],
+                        "headline-xl": ["Anybody"],
+                        "display-hero": ["Anybody"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-xl": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "display-hero": ["80px", {"lineHeight": "88px", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "stats-number": ["24px", {"lineHeight": "24px", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .skew-x-box { transform: skewX(-12deg); }
+        .skew-x-reverse { transform: skewX(12deg); }
+        .rim-light { border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .gold-border-glow:hover { box-shadow: 0 0 15px rgba(255, 202, 69, 0.3); }
+        body { background-color: #0b1326; color: #dae2fd; }
+        
+        /* Combined styles from other pages */
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .skew-x-box { transform: skewX(-12deg); }
+        .skew-x-reverse { transform: skewX(12deg); }
+        .rim-light { border-top: 1px solid rgba(255, 255, 255, 0.1); }
+        .gold-border-glow:hover { box-shadow: 0 0 15px rgba(255, 202, 69, 0.3); }
+        body { background-color: #0b1326; color: #dae2fd; }
+.split-card-bg {
+            background: linear-gradient(135deg, #004b93 60%, #ffca45 60%);
+        }
+        .text-stroke-secondary {
+            -webkit-text-stroke: 1px #ffca45;
+            color: transparent;
+        }
+        .active-filter {
+            background-color: #ffca45;
+            color: #003062;
+        }
+        .player-card-hover:hover .player-img {
+            transform: scale(1.05) translateY(-10px);
+            filter: grayscale(0);
+        }
+.yak-card-bg { background: linear-gradient(135deg, #004b93 0%, #003062 100%); position: relative; overflow: hidden; } .yak-card-bg::before { content: ''; position: absolute; inset: 0; opacity: 0.1; background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100 L50 0 L100 100 Z' fill='%23ffffff'/%3E%3C/svg%3E"); background-size: 40px; } .yak-horn-accent { position: absolute; top: -10px; right: -10px; width: 60px; height: 60px; background: #ffca45; clip-path: polygon(100% 0, 0 0, 100% 100%); opacity: 0.2; z-index: 1; } .mountain-peak-badge { clip-path: polygon(50% 0%, 100% 100%, 0% 100%); }
+.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.fill-icon {
+    font-variation-settings: "FILL" 1, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.gold-gradient {
+    background: linear-gradient(135deg, #f7be1d 0%, #ffdf9a 50%, #e4ae00 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent
+    }
+.gold-border-gradient {
+    border-image: linear-gradient(135deg, #f7be1d, #e4ae00) 1
+    }
+.glass-panel {
+    background: rgba(45, 52, 73, 0.4);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(137, 206, 255, 0.2);
+    box-shadow: inset 0 0 20px rgba(137, 206, 255, 0.05)
+    }
+.energy-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255, 202, 69, 0.15) 0%, rgba(11, 19, 38, 0) 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0
+    }
+.bg-stadium {
+    background-image: linear-gradient(to bottom, rgba(11, 19, 38, 0.7), rgba(11, 19, 38, 1)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuD_5gLvzURCx-3dZedM5skaGvEFeMWBfGpOuTLWv6URbv4T5bOZcJk2ne3Eq29ZNaaiJ2MBziaZeiob-OFEpyYHcN-WrwIZiF9oOqprHUrHYJAWCOwFot-2FEHNmOJJGlC6JnyD_YUtvEc1Q8dtkpLLdXt37JPaZsajdH0AP7gmguaEk0sbQX6Lqu_HG5aZG-hdMT5wQgoi1cjMgHaFuVHvHosE6n54EthgAlyJpGPRsvzMOMQNVByao2E1RgtRelsV_-JMBZW5MOA);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed
+    }
+.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-clip {
+            clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
+        }
+.metallic-text {
+            background: linear-gradient(135deg, #FFD700 0%, #FFF8DC 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(11, 19, 38, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(140, 145, 156, 0.2);
+        }
+        .yak-glow {
+            box-shadow: 0 0 20px rgba(255, 202, 69, 0.15), inset 0 0 20px rgba(255, 202, 69, 0.05);
+        }
+.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-scrim {
+            background: linear-gradient(to right, #060e20 0%, #060e20 40%, transparent 100%);
+        }
+        .card-hover:hover {
+            box-shadow: 0 10px 30px -10px rgba(168, 200, 255, 0.2);
+        }
+.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .yaks-gradient-scrim {
+            background: linear-gradient(0deg, #0b1326 0%, rgba(11, 19, 38, 0.8) 50%, transparent 100%);
+        }
+        .angled-cut {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 98% 100%, 0 100%);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+.material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .masonry-grid {
+            columns: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) { .masonry-grid { columns: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { columns: 3; } }
+        .masonry-item { break-inside: avoid; margin-bottom: 24px; }
+        
+        .elite-glow:hover {
+            box-shadow: 0 0 15px rgba(255, 202, 69, 0.4);
+            border-color: #ffca45;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+
+<!-- Custom Toast Notification -->
+<div id="notice-toast" class="hidden fixed bottom-6 right-6 z-50 bg-surface-container border-2 border-secondary p-6 shadow-2xl skew-x-box max-w-sm">
+    <div class="skew-x-reverse flex items-center gap-4">
+        <span class="material-symbols-outlined text-secondary text-[32px]">info</span>
+        <div>
+            <h4 class="font-headline-md text-sm uppercase text-secondary">Roster Update</h4>
+            <p id="notice-toast-text" class="text-body-md text-xs text-on-surface mt-1"></p>
+        </div>
+        <button onclick="closeNotice()" class="text-outline hover:text-white ml-auto">
+            <span class="material-symbols-outlined text-sm">close</span>
+        </button>
+    </div>
+</div>
+
+<!-- Header / Sticky Navigation Bar -->
+<header class="bg-surface-dim docked full-width top-0 sticky z-50 border-b-2 border-secondary shadow-lg shadow-secondary/10">
+    <div class="flex justify-between items-center w-full px-margin-desktop h-20 max-w-container-max mx-auto">
+        <div onclick="showSection('home')" class="font-headline-md text-headline-md font-black text-secondary tracking-tighter cursor-pointer uppercase">
+            KARNALI YAKS
+        </div>
+        
+        <!-- Desktop Navigation Menu -->
+        <nav class="hidden lg:flex items-center space-x-6">
+            <a class="nav-link font-label-sm uppercase text-secondary border-b-2 border-secondary pb-1 cursor-pointer" data-section="home" onclick="showSection('home')">Home</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="squad" onclick="showSection('squad')">Squad</a>
+
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="matches" onclick="showSection('matches')">Matches</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="standings" onclick="showSection('standings')">Standings</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="shop" onclick="showSection('shop')">Shop</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="news" onclick="showSection('news')">News</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="videos" onclick="showSection('videos')">Videos</a>
+            <a class="nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer" data-section="gallery" onclick="showSection('gallery')">Gallery</a>
+        </nav>
+        
+        <!-- Actions & Mobile Menu Trigger -->
+        <div class="flex items-center space-x-4 lg:space-x-6">
+            <button onclick="showSection('shop')" class="material-symbols-outlined text-secondary hover:scale-105 duration-200 transition-all">shopping_cart</button>
+            <button onclick="showSection('player-profile')" class="material-symbols-outlined text-secondary hover:scale-105 duration-200 transition-all">person</button>
+            <button onclick="showSection('matches')" class="bg-secondary text-on-secondary px-6 py-2 font-bold uppercase text-[14px] hover:bg-secondary-fixed transition-colors skew-x-box">
+                <span class="inline-block skew-x-reverse">Tickets</span>
+            </button>
+            <button class="lg:hidden text-secondary focus:outline-none" onclick="toggleMobileMenu()">
+                <span class="material-symbols-outlined text-[32px]">menu</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-surface-dim/95 backdrop-blur-md pt-24 px-6 flex flex-col space-y-6">
+    <button class="absolute top-6 right-6 text-secondary" onclick="toggleMobileMenu()">
+        <span class="material-symbols-outlined text-[32px]">close</span>
+    </button>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-secondary cursor-pointer" data-section="home" onclick="showSection('home')">Home</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="squad" onclick="showSection('squad')">Squad</a>
+
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="matches" onclick="showSection('matches')">Matches</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="standings" onclick="showSection('standings')">Standings</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="shop" onclick="showSection('shop')">Shop</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="news" onclick="showSection('news')">News</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="videos" onclick="showSection('videos')">Videos</a>
+    <a class="mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer" data-section="gallery" onclick="showSection('gallery')">Gallery</a>
+</div>
+
+<!-- Main SPA Content Wrapper -->
+<main>
+    <div id="section-home" class="page-section ">
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-50 grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A high-intensity cinematic shot of a modern cricket stadium at night, with massive floodlights creating a dramatic 'stadium lighting' effect. In the foreground, a shadowy, powerful silhouette of a yak is subtly integrated into the mountain mist of the Karnali peaks. The overall atmosphere is aggressive and elite, dominated by deep navy blues, pitch blacks, and brilliant golden light flares." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWo3S2-6u9Kjp6mrWZAbpfq9KuoC0vOdfHvJW2YZkYgN8o7bWMlKaiylT_kn1ftewXKruO-is9nUrxPxhDOGC6lWSu9xAR6mkmc3Vvva2lqjZcUzUDnvIB0Pj_fHx2wZtcLH7OOj8-C1qqk919yLYLNgc9OikO6k5orwMfLRbqD91lrbcXlxsN9H_uQWo8de_kqowX7grjJ31vLJIy6XC79iFFp3QHGJV7sjSFknladDQ5joMcEGQMqgEplv8x55dSQMUb6ta0lGY">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-surface-dim opacity-90"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-surface-dim via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-4xl">
+<span class="inline-block px-4 py-1 bg-secondary text-on-secondary font-label-sm mb-6 skew-x-box uppercase">
+<span class="inline-block skew-x-reverse">Nepal Premier League</span>
+</span>
+<h1 class="font-display-hero text-display-hero uppercase leading-none mb-4 italic text-on-surface">
+                        Rise of <br><span class="text-secondary">The Yaks</span>
+</h1>
+<p class="font-body-lg text-outline max-w-2xl mb-10">
+                        Hailing from the rugged terrains of Karnali, we bring the grit of the mountains to the cricket pitch. Aggressive. Elite. Unstoppable.
+                    </p>
+<div class="flex space-x-4">
+<button onclick="showSection('squad')" class="bg-secondary text-on-secondary px-10 py-4 font-headline-md font-black uppercase skew-x-box gold-border-glow transition-all">
+<span class="inline-block skew-x-reverse">Join the Herd</span>
+</button>
+<button onclick="showSection('videos')" class="border-2 border-on-surface text-on-surface px-10 py-4 font-headline-md font-black uppercase skew-x-box hover:bg-on-surface hover:text-surface-dim transition-all">
+<span class="inline-block skew-x-reverse">Watch Promo</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Side Text Anchor -->
+<div class="absolute right-[-100px] bottom-1/4 rotate-90 hidden lg:block">
+<span class="font-display-hero text-[120px] text-surface-container-high opacity-10 uppercase select-none">MOUNTAIN GRIT</span>
+</div>
+</section>
+<!-- Match Countdown -->
+<section class="bg-primary-container py-12 relative border-y-4 border-secondary/20">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="flex items-center space-x-8 flex-1 justify-end">
+<div class="text-right">
+<h3 class="font-headline-md text-on-surface">KARNALI YAKS</h3>
+<p class="text-secondary font-label-sm uppercase tracking-widest">Home</p>
+</div>
+<img alt="Yak Logo" class="w-24 h-24 object-contain grayscale brightness-200" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDv8EmClS4yX3EDnb8T7YjnNemYNhJ-bfmPRyZdTnqxESP_HIMgLYFJYSeehhSE8io0C3-pv4YfpOB5SF58H6GChEbBnz6Zd_KoQEbIZwHp36l3HWwhnb1ULJYmhmgqRyqRK5vffBdHUKmvc6g_wqI5hoGosXO3ZptFyONSVPVQl35glSDljiqaH-uv65lu0qRxTKJHdHxpiUUyxfgM7cgZmcIDvDVdAHxJeLrwnD8f1RdMZDhTRW1hWaGZemsTkvbaOwiSqivtA8U">
+</div>
+<div class="text-center px-12 border-x border-outline-variant flex flex-col items-center">
+<span class="font-label-sm text-secondary mb-4 uppercase">Next Battle In</span>
+<div class="flex space-x-4">
+<div class="text-center">
+<div class="font-headline-xl leading-none mb-1 text-on-surface">02</div>
+<div class="text-[10px] uppercase font-bold text-outline">Days</div>
+</div>
+<div class="font-headline-xl leading-none text-secondary">:</div>
+<div class="text-center">
+<div class="font-headline-xl leading-none mb-1 text-on-surface">14</div>
+<div class="text-[10px] uppercase font-bold text-outline">Hrs</div>
+</div>
+<div class="font-headline-xl leading-none text-secondary">:</div>
+<div class="text-center">
+<div class="font-headline-xl leading-none mb-1 text-on-surface">45</div>
+<div class="text-[10px] uppercase font-bold text-outline">Min</div>
+</div>
+</div>
+<div class="mt-6 font-label-sm bg-secondary text-on-secondary px-4 py-1 italic font-black skew-x-box">
+<span class="inline-block skew-x-reverse">VS KATHMANDU KINGS</span>
+</div>
+</div>
+<div class="flex items-center space-x-8 flex-1 justify-start">
+<div class="w-24 h-24 rounded-full bg-surface-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[48px] text-outline">sports_cricket</span>
+</div>
+<div class="text-left">
+<h3 class="font-headline-md text-on-surface">POKHARA PALS</h3>
+<p class="text-outline font-label-sm uppercase tracking-widest">Away</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Top Yaks Section -->
+<section class="py-24 bg-surface-dim">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg uppercase italic leading-tight text-on-surface">Elite <span class="text-secondary">Performers</span></h2>
+<div class="h-2 w-32 bg-secondary mt-4"></div>
+</div>
+<a onclick="showSection('squad')" class="font-label-sm text-secondary hover:underline uppercase flex items-center space-x-2 cursor-pointer">
+<span>View Full Squad</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Player Card 1 -->
+<div class="group relative bg-surface-container overflow-hidden rim-light transition-all hover:-translate-y-2 border border-outline-variant/10">
+<div class="h-[450px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A sharp, high-contrast studio portrait of a professional cricket player in a Karnali Yaks jersey, standing aggressively. The lighting is cinematic with deep blue shadows and a sharp golden rim-light highlight on his shoulder. Background is a dark navy gradient with subtle mountain textures. The player has a look of focused determination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM-E4VytmtTDzfbIYXldMGBsrvepUA-dlFL_xZGllOuSvp3OGl2mNYuW-dUhHQdQQ0HCwJiF4zhOv6zSRxYkjE-v8XIisZpZDwl891ypJBT3ybO8P6Z3mWJTD5wNpXnxZgVDNOR4eOcncNjQq1rEcAGxZLsuqbQG074MmvptIUHXUOkCxU1kDf30VMBxvuxAqh5oPlUMUrkUA5soj2rMNsEFz9fTrU3Do6bQvGwIbTGxxRroCKDJTJqKkUZYdGjlIqShtpphOECJA">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8">
+<span class="bg-secondary text-on-secondary px-3 py-1 font-label-sm text-[10px] skew-x-box inline-block mb-3">
+<span class="inline-block skew-x-reverse uppercase">All-Rounder</span>
+</span>
+<h3 class="font-headline-md text-on-surface uppercase mb-4">Somer Malla</h3>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-outline-variant/30">
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">Strike Rate</p>
+<p class="font-stats-number text-secondary text-stats-number">148.5</p>
+</div>
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">Wickets</p>
+<p class="font-stats-number text-on-surface text-stats-number">24</p>
+</div>
+</div>
+</div>
+<div class="absolute top-4 right-4 bg-secondary text-on-secondary w-12 h-12 flex items-center justify-center font-stats-number text-xl skew-x-box">
+<span class="inline-block skew-x-reverse">07</span>
+</div>
+</div>
+<!-- Player Card 2 -->
+<div class="group relative bg-surface-container overflow-hidden rim-light transition-all hover:-translate-y-2 border border-outline-variant/10">
+<div class="h-[450px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Action photography of a cricket batter swinging a bat with explosive power. The background is blurred to emphasize the speed and motion. High-contrast lighting with golden dust particles in the air, creating an athletic and premium stadium feel. The colors are deep navy and vibrant gold." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjSaxd2oZeW1FBEPv_dimn2emw7nFZE5BMl5qqEWWOmMuhb7lgo49Ma8D5_M_2g9I7tLVajS9_nBOZIAzSN86-xN7dgVM9-KEb2srhWQKUFM9UxkZUbr8tq830dqxIAe3F9Skk1JHPQZyevUWIsBdedIU8kUWKjIkyTU-KFeyxEb2xZqWhNqd2wjk1fUYthJ6gLZeehs4hOtr26SuAaU33jBU8DNMCtCQRAAAmFqKV6o4TfY8mWQfQ9TRvOyudfSLvD1VdsbkJW1g">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8">
+<span class="bg-secondary text-on-secondary px-3 py-1 font-label-sm text-[10px] skew-x-box inline-block mb-3">
+<span class="inline-block skew-x-reverse uppercase">Opening Batter</span>
+</span>
+<h3 class="font-headline-md text-on-surface uppercase mb-4">Gyanendra B.</h3>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-outline-variant/30">
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">Avg Runs</p>
+<p class="font-stats-number text-secondary text-stats-number">42.8</p>
+</div>
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">High Score</p>
+<p class="font-stats-number text-on-surface text-stats-number">102*</p>
+</div>
+</div>
+</div>
+<div class="absolute top-4 right-4 bg-secondary text-on-secondary w-12 h-12 flex items-center justify-center font-stats-number text-xl skew-x-box">
+<span class="inline-block skew-x-reverse">19</span>
+</div>
+</div>
+<!-- Player Card 3 -->
+<div class="group relative bg-surface-container overflow-hidden rim-light transition-all hover:-translate-y-2 border border-outline-variant/10">
+<div class="h-[450px] overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A powerful low-angle shot of a fast bowler mid-delivery. His muscles are tensed, and his gaze is intensely focused on the wickets. The stadium lights behind him create a halo effect. The color palette is high-contrast black and gold, with athletic command and mountain grit evident in every detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJO5aIYXKDZoq97dWbfeb3kpz4Efmpxk3EtnlwhYnLjS6W2735r0f34hll5xJelyr8JcRf_lDLJEDEem7qWyGzU88zB6zpV11kVWwMerYqLrJ46GljKVbj5M1AKy3KaGpvzHhtDWTE8-Mcl7C_cvsdAVNXtVYC5cT4zsvmM7spdJBZz7zSeQCvpkfEaw0falzDWw8BxAgxbY9QX0kPou9MSrE0dxlPN-5fzoAfhbNPf4chxmIjwoESz5dGS6RZDwUsz9cuAdbbj6w">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-90"></div>
+<div class="absolute bottom-0 left-0 right-0 p-8">
+<span class="bg-secondary text-on-secondary px-3 py-1 font-label-sm text-[10px] skew-x-box inline-block mb-3">
+<span class="inline-block skew-x-reverse uppercase">Fast Bowler</span>
+</span>
+<h3 class="font-headline-md text-on-surface uppercase mb-4">Lalit R.</h3>
+<div class="grid grid-cols-2 gap-4 pt-4 border-t border-outline-variant/30">
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">Speed</p>
+<p class="font-stats-number text-secondary text-stats-number">145k</p>
+</div>
+<div>
+<p class="text-outline text-[10px] uppercase font-bold">Economy</p>
+<p class="font-stats-number text-on-surface text-stats-number">6.2</p>
+</div>
+</div>
+</div>
+<div class="absolute top-4 right-4 bg-secondary text-on-secondary w-12 h-12 flex items-center justify-center font-stats-number text-xl skew-x-box">
+<span class="inline-block skew-x-reverse">22</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento News Grid -->
+<section class="py-24 bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg uppercase italic mb-12 text-on-surface">Latest <span class="text-secondary">Updates</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-2 gap-6 h-auto md:h-[600px]">
+<!-- Main Story -->
+<div class="md:col-span-2 md:row-span-2 relative overflow-hidden group cursor-pointer border border-outline-variant/20">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A grand cinematic view of the Karnali region mountains with the Karnali Yaks team practicing in an open-air field. The rising sun casts long shadows and a brilliant golden glow over the scene. The mood is heroic and resilient, reflecting 'Mountain Grit'. The visual style is premium with sharp details and deep navy blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCygsQzusQB_NScXDpZfgLQaXhel8H6uiO5kGZZVH5LiKzaSIF7p7yuUngCdICnfYPbh8NH7oyg6USjR16dLHu10cTnUwbJV0UlpTWRjIFPJjswgke8SpQvNoZMyr2aturRS6Dwy3VmJDZzNpCyyECSOKOdaeMBIOzcTEzZ7uDUWdqFePZgXnFzawQdZe1pioT-deDf-lH5JZ_T6jnYpWYfhLLJo3fC5hJEKnqfq4MlFRdsVWyxGXNpGhgceJ-7GXPtGuLlzLNcn2Y">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<span class="font-label-sm text-secondary text-[12px] uppercase mb-2 block">Match Report</span>
+<h3 class="font-headline-md text-on-surface uppercase group-hover:text-secondary transition-colors">Yaks Dominate in Pre-Season Friendlies</h3>
+<p class="text-outline text-body-md mt-4 line-clamp-2">A dominant performance from the bowling unit secured a convincing victory against the regional select XI...</p>
+</div>
+</div>
+<!-- Side Story 1 -->
+<div class="md:col-span-2 relative overflow-hidden group cursor-pointer border border-outline-variant/20">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Close up shots of the new Karnali Yaks team jersey featuring intricate traditional mountain patterns in gold against a deep navy blue fabric. The lighting is studio-quality, emphasizing the premium texture and high-octane contrast of the design. Elite sports brand aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc_bSedpa5jUC28xnY6EcxLvX6N9SviXzB-MWF2aZUYZiZ6xPQwI7QFyYDWT4GtmjwoLNJTfP_HEXVKS0_FcDnECB0815ievCN_kfLfSPn_1vujHplFgIRp3PVW-90ozvRn-kTZOUNw9mFSkFvBwOBOcwYuRT05rS2wxASE6G4kXVQz7ciXlqRBgoPNYuHG_hlknkX9bXLsyB3p4c5YFOFc9SYxpC_DO9zEF7fAAdFtNPTxiaPkXudmGON7br-ROirzhTkWoDgI6I">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="font-headline-md text-[20px] text-on-surface uppercase group-hover:text-secondary transition-colors">New Season Kit Revealed</h3>
+</div>
+</div>
+<!-- Side Story 2 -->
+<div class="md:col-span-1 relative overflow-hidden group cursor-pointer border border-outline-variant/20">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A focused image of a cricket ball hitting the wickets at high speed with dust and wood splinters flying. High speed photography with athletic command and brutalist lighting. Deep shadows and gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsWaWz9_iMufvqr_XG5Yjg-ePAYCPBPq6twEZ9W9t1CsqFhu8lHRUkktpAvWM2cTtocDYzafDcsV_oycfqVwY1DgwOF5wk6pP5AuvHsJj7eFA28RxtKbF257GmEA6ATJ9iz4iNWcWi26pHNrVkSmm5zMa10RLEiyfQ7QQ1JMtEJSSVFiMvffalpMjj_B_AmhJX0D0b9UGkMKR9ierq6BFVAV9anK68ZR28Eduq6eWzqdCxHuJ7QVMdkxY0i1JwQXlfHCxUDjGMXl4">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-4">
+<h3 class="font-headline-md text-[16px] text-on-surface uppercase">Training Camp Updates</h3>
+</div>
+</div>
+<!-- Side Story 3 -->
+<div class="md:col-span-1 relative overflow-hidden group cursor-pointer border border-outline-variant/20">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Passionate cricket fans in a stadium waving a large flag of the Karnali Yaks. The scene is filled with energy and high-contrast color. The lighting simulates 'stadium lighting' with brilliant highlights and deep athletic shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPkad8-QoIiUDbu-HK3J-nliy6L2yoF1UXnExsFZhmcP9A-cIkl_uPelnwygx4o5ycjvy-i-mZwUtwT9e22Mw-yYkVqshOQzMuIyGT0L8CAtQRPooTXgOPUt95xa1plSCdAH2p6aKzamzMPHGLHd0RFyBB4uCn7I7spOYZqmWaA96HDBM7FjClWMonx33jTccrC_hVA_dHU5ykZ0hiEVtdyQHnrL7GEtQb9ejoqDjXHes0PQMGFmJbEgEcFb4vz7mLxeZjydW3-c8">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-4">
+<h3 class="font-headline-md text-[16px] text-on-surface uppercase">Fan Club Memberships</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Shop CTA -->
+<section class="py-24 relative bg-secondary overflow-hidden">
+<div class="absolute inset-0 opacity-10 flex items-center justify-center overflow-hidden pointer-events-none">
+<span class="text-[300px] font-display-hero text-on-secondary whitespace-nowrap -rotate-12">GEAR UP GEAR UP GEAR UP</span>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10 flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="max-w-xl">
+<h2 class="font-display-hero text-[56px] text-on-secondary uppercase leading-none mb-6">Wear the <br>Mountain Spirit</h2>
+<p class="text-on-secondary font-body-lg mb-8 font-semibold">Get the official 2024 Karnali Yaks Match Jersey and training apparel. Built for peak performance.</p>
+<button onclick="showSection('shop')" class="bg-on-secondary text-secondary px-12 py-5 font-headline-md text-xl uppercase skew-x-box shadow-xl hover:bg-surface-variant transition-all">
+<span class="inline-block skew-x-reverse">Explore Shop</span>
+</button>
+</div>
+<div class="relative group">
+<div class="absolute inset-0 bg-on-secondary skew-x-box translate-x-4 translate-y-4"></div>
+<img class="w-full max-w-md relative z-10 border-4 border-on-secondary skew-x-box hover:scale-105 transition-transform duration-300" data-alt="A professionally staged product photo of a dark navy sports jersey with gold trim, laid out on a dark textured surface. The Karnali Yaks logo is prominently displayed on the chest. The lighting is crisp and premium, using rim lighting to highlight the fabric texture and gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhyZIUO61Qn_MJVh4Gtm22_1UUoPiHHSUQ8ziVTTcCl6FAjUSkyc_YtyAPWQtBwAW1d6dy8W09PdHWnBS-F_Hl2ke1VqORQzt1tv0uONOev5EmHEkH-FZbuOaBjBU83U7rlER0pPEC4ucqVTGsqlHmFtDt78ZVVImjz3sIGu8OVCAD-Q2TyXfUHqkA8P-9UnLGox_LVsj41cYf5ULd4BeCiwJMIBv6SDrnJrZmYJy5R0NlPUFneIm0_WWvzoSzbkC2hB2MYpDgncg">
+</div>
+</div>
+</section>
+</div>
+<div id="section-squad" class="page-section hidden">
+<!-- Hero Section -->
+<section class="relative h-[400px] flex items-end pb-16 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="A cinematic, wide-angle shot of a cricket stadium at dusk under powerful stadium lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDr32i4gsr28M7a2TvxCK7E9hH5vnJNjE_JN2_u6wZIA54uJUyugE7WuFqkMVNTeD8I7aR2ebMXuYSt7kS2T3Gqf_IQgYh_oZzvcEslfHL507hmdMN1S1gwrkvQZFp2XIc9KJrL-Bc3Utrrh_9f2i4Y3s05zSV2aFLAGEKJalGPpaJJFSLwNqcE0WvbWzUvQBuIMU18Wf_BH7er2cN56xOr7xHpLwF6LUsFyLE0G7Q3YiJZ0mHzrd7ShHbTc08UpsLUvfDWsEa7Is">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full px-margin-desktop max-w-[1440px] mx-auto">
+<p class="font-label-sm text-secondary mb-2 tracking-[0.2em] uppercase">ELITE ROSTER</p>
+<h1 class="font-headline-xl text-headline-xl text-white uppercase italic leading-none">OUR YAKS</h1>
+</div>
+</section>
+<!-- Filter Bar -->
+<section class="bg-surface-container-low border-y border-outline-variant sticky top-20 z-40">
+<div class="max-w-[1440px] mx-auto px-margin-desktop py-4 flex flex-wrap gap-4 items-center">
+<span class="font-label-sm text-outline uppercase mr-4">Filter by Role:</span>
+<button class="px-6 py-2 font-label-sm active-filter border border-secondary transition-all">ALL MEMBERS</button>
+<button class="px-6 py-2 font-label-sm text-secondary border border-secondary hover:bg-secondary/10 transition-all">BATTER</button>
+<button class="px-6 py-2 font-label-sm text-secondary border border-secondary hover:bg-secondary/10 transition-all">ALL ROUNDER</button>
+<button class="px-6 py-2 font-label-sm text-secondary border border-secondary hover:bg-secondary/10 transition-all">BOWLERS</button>
+<button class="px-6 py-2 font-label-sm text-secondary border border-secondary hover:bg-secondary/10 transition-all">WICKETKEEPER</button>
+</div>
+</section>
+<!-- Squad Grid -->
+<section class="py-20 px-margin-desktop max-w-[1440px] mx-auto"><!-- Batters -->
+<div class="mb-20">
+<div class="flex items-center gap-6 mb-12">
+<h2 class="font-headline-lg text-headline-lg text-white uppercase italic tracking-tighter">BATTERS</h2>
+<div class="h-[1px] flex-grow bg-gradient-to-r from-secondary/50 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFt4F5_2WREHN4_w9sJSskZioWk7SBqxL18RA7d8jWHvk2udis5KITLZ8vg3rdxdvxgwwqfFzQUjrdj6YuwPmo123quL5nNmQziDehRAQwq4w70mH3tMA9CxFMrius_WrfJNMQ5jYeDbU-pAzOKHJmG1BA2MXt1Pj-nBw3bNNO2S1wJ83o2lu9_GsYY4jT8mKrba2tU-LZ7swJE6ym9O9ygctUqFosWIZ4J8kqK3SOs1mFqc61IQaV9fcfhZd6mWKexuhCuP9Knvk"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Elite Batter</p><h3 class="font-headline-md text-white uppercase italic mb-4">Sompal Kami</h3><button onclick="showSection('player-profile')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCf9copslxt2XS0e9oxUuZ9_vFKim92s_9v_qgErTB94DsAEIF1-fTxXcoeeWahOpZInFyT_CzDWyktjbBtnu6tZtNqXSsemiIuZyqth94XMzo1uBLFaQScqujBZqLBxV6zpLC8ThzI3ydranFCmFCDaqmYJjRQUmHDUG0-PUHemwPyatwQ1fm1IUzueA4TtrcNiYPRGbEj5g6u2U6U4QOT2Mfx9ihSuE-XKuBHZPaVTAXtGwvQsMIaMD4UqB3dI8ZrT4wAYlSx22E"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Opener</p><h3 class="font-headline-md text-white uppercase italic mb-4">Bhim Sharki</h3><button onclick="showPlayerNotice('Bhim Sharki')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVHvmEJadu9B8C5fhnJV-zRFNCB7uxTdnR_N4IwvmIch_qThObGwUIF7ICM0WehUnXCGiAbn3xaMuzy6VEk926dqMpg2h-A7WE5gtzB3RsFp19iz4FeVaeDHd8nEse1KhYEkyhGyOvLCikWJv6v4qzIaqSEVcM3uRWF6_pHcLfV_DfhGRCSeCSVbdOcnhh2n6NrEneMmXX0wo-OQE4j9SkM1Gi8V-Ydod51KK9ySS82ztlVCapD268bOsH1UrKkxESi_1GDL0kUQ4"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Middle Order</p><h3 class="font-headline-md text-white uppercase italic mb-4">Dev Khanal</h3><button onclick="showPlayerNotice('Dev Khanal')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAv92ilS_LH_IB59dnSgsfFNWJ4ryyuj_K6PLKAeXZ_XB2GMs1uzUwGjzjmYMz8_hz6cKd1lCHpWcQnxrvWVFMrzCGw-99B0UVa4feqlJYyN711aQSSQqWli3CyzWShh2DqwKooi60URSrYQmiMajmYlwvz7Uuu7dRiwAxaEBAGv5sH7wyvuWsWgMx_ut4g7vlmkPsdLQnJRkqQI8_yC6kB3ORjXz2NcQjqdml7wwfcSsUGJ-XLi1CjxcCy9Pu9GGBhIY7J1eZ2QZI"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Batter</p><h3 class="font-headline-md text-white uppercase italic mb-4">Rit Gautam</h3><button onclick="showPlayerNotice('Rit Gautam')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div></div>
+</div>
+<!-- All Rounders -->
+<div class="mb-20">
+<div class="flex items-center gap-6 mb-12">
+<h2 class="font-headline-lg text-headline-lg text-white uppercase italic tracking-tighter">ALL ROUNDERS</h2>
+<div class="h-[1px] flex-grow bg-gradient-to-r from-secondary/50 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtVhYZJEE4luQpi4rzoRW8SgUZjZz9p8BLElo7cO4N83KFIdSG4dw7GYJWkCMXsw_NVAjVjzZvpEEF1YC0B2ocWtb2uz6d1TT2NxScW1cpXfDtA-3g1UoOMdqSPYml7pv6WD7szt2hwsinQ-HHbPl6BfcgZ7LoUED_eotH4l7wt6Sgembf8F2hpKlQzZR1LYkAcoU98ZzgxGSNIylALocoub02OMOtSHd0GOiFryhxsab1_v8pbVNaGylevXjVraAupQbh5oiSrac"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Dynamic All-Rounder</p><h3 class="font-headline-md text-white uppercase italic mb-4">Gulshan Jha</h3><button onclick="showPlayerNotice('Gulshan Jha')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div></div>
+</div>
+<!-- Bowlers -->
+<div class="mb-20">
+<div class="flex items-center gap-6 mb-12">
+<h2 class="font-headline-lg text-headline-lg text-white uppercase italic tracking-tighter">BOWLERS</h2>
+<div class="h-[1px] flex-grow bg-gradient-to-r from-secondary/50 to-transparent"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><div class="group shield-card transition-all duration-500 hover:scale-105"><div class="mountain-texture"></div><div class="aspect-[4/5] relative"><img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY0BsLxYXRyaTFfZtvi6JikHIJg9q6bViSsUrktSgxca8V61yI_G0c4LkB_JT0pG7V7xevuqt5IAK0tB1AX_3AwCw8jezB--uJWMrYCgXJeBMAwJ38qFUAYouZ3bPlHcOt3xFIEEddF5Nb81X9kjfr3XehxBft5uCIbfNunkDSXcCR13AifNQzK6KTGhGIwBN6wvX_tQyfzsdP_MhDV5-2AUlt18j8ieG6Wbo8uAjtK5CWyL4oNfdjUzDr6QqS52-D-SQZRP6ib74"><div class="absolute inset-0 bg-gradient-to-t from-[#001b3c] to-transparent opacity-60"></div></div><div class="p-6 text-center relative z-10 pb-12"><p class="font-label-sm text-secondary text-[10px] uppercase tracking-widest mb-1">Fast Bowler</p><h3 class="font-headline-md text-white uppercase italic mb-4">Mousom Dhakal</h3><button onclick="showPlayerNotice('Mousom Dhakal')" class="w-full bg-secondary text-on-primary py-2 font-label-sm uppercase tracking-widest hover:bg-white transition-colors">View Profile</button></div></div></div>
+</div></section>
+<!-- CTA Section -->
+<section class="bg-secondary-container py-16">
+<div class="max-w-[1440px] mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8">
+<div>
+<h2 class="font-headline-lg text-on-primary uppercase mb-2">JOIN THE HERD</h2>
+<p class="font-body-lg text-on-primary/80">Support your favorite Yaks with official merchandise and fan club perks.</p>
+</div>
+<div class="flex gap-4">
+<button class="bg-on-primary text-secondary px-10 py-4 font-label-sm uppercase font-bold rounded-lg hover:scale-105 transition-all">FAN CLUB JOIN</button>
+<button class="bg-transparent border-2 border-on-primary text-on-primary px-10 py-4 font-label-sm uppercase font-bold rounded-lg hover:bg-on-primary hover:text-secondary transition-all">VISIT SHOP</button>
+</div>
+</div>
+</section>
+</div>
+<div id="section-player-profile" class="page-section hidden">
+<div class="energy-glow top-20 left-1/4"></div>
+<div class="energy-glow top-1/2 right-10"></div>
+<div class="max-w-[1440px] mx-auto relative z-10">
+<!-- Hero Section: Player Portrait & Title -->
+<div class="flex flex-col md:flex-row items-center justify-center gap-12 mb-20">
+<!-- Portrait with Horn Shield -->
+<div class="relative w-[300px] h-[400px] md:w-[400px] md:h-[500px] flex items-center justify-center">
+<div class="absolute inset-0 bg-contain bg-center bg-no-repeat opacity-80" style="background-image: url('https://lh3.googleusercontent.com/aida/AP1WRLvS8tweAq3QTm0sdBqyT_ju2jAvZbQYUMJV0YJPQaK_CBLGMLrexG_C7SJDzgagsCnVae4JO6bcOH1xBcCU8nPTAcRiCw1Y9j-OC-fzlActji0irbEYyapvHlC0pxA-iQHDfXD_HQRNpzB05Xt7jT-doxJASEm08p1IsUFcVZZiFXLyLpszmrtm4CPLVovaklV6aWaunHcajrYcerlYEUWMfnvUhui-gEdm2XPMlrOxckdEHEqxdIinDw');"></div>
+<div class="absolute inset-x-0 bottom-0 h-3/4 bg-gradient-to-t from-background to-transparent z-10"></div>
+<!-- Player Image Placeholder -->
+<img alt="A powerful portrait of a cricket player in a dark navy jersey with gold accents, looking aggressively at the camera. Professional studio lighting with a dark background. High contrast, athletic style." class="relative z-0 h-[90%] object-cover object-top mask-image-bottom drop-shadow-2xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0JTZIy_KvARI5YfiiJwXc71NS9C_i0eLeu3nKDpOS6GXGOMMK2W7SjWWE0zk7XL3euG8MYM8JIBrQVSAzdRq4asEaQc16IlpREDp_DKgOp1Hqb7pObHmNriSGekoRYApodIhJsGDVqVW6r_qixqcXCWg86ozw1BhIPIK9KTT_b-Lbgk7GN8QWhyD4cjQa9NaM-Yh5RglcTzLwhgpySVS_U198Xqh-PNgtOu6JI3IlhEMMvEPgf8vwIDML-VnyixJjcCpBOdjZQ3E" style="-webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);">
+</div>
+<!-- Title & Basic Info -->
+<div class="text-center md:text-left flex flex-col gap-stack-sm">
+<span class="font-label-sm text-label-sm text-secondary tracking-[0.2em] uppercase">Squad #77</span>
+<h1 class="font-headline-xl text-headline-xl md:text-[80px] uppercase text-on-surface leading-none tracking-tight shadow-black drop-shadow-lg">
+                        SOMPAL <br> <span class="gold-gradient">KAMI</span>
+</h1>
+<div class="inline-flex items-center gap-2 px-4 py-1.5 bg-surface-container-highest/80 border border-outline/30 rounded w-fit mx-auto md:mx-0 mt-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">bolt</span>
+<span class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider">Elite All-Rounder</span>
+</div>
+</div>
+</div>
+<!-- Bento Grid: Stats & Info -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-16">
+<!-- Bio Card (Spans 8 columns on desktop) -->
+<div class="md:col-span-8 glass-panel rounded-xl p-8 relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-bl-full blur-2xl transition-all duration-500 group-hover:bg-secondary/20"></div>
+<h2 class="font-headline-md text-headline-md text-secondary mb-4 uppercase flex items-center gap-2">
+<span class="material-symbols-outlined">person_book</span> Player Bio
+                    </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        A powerhouse of energy and relentless determination, Sompal Kami brings unmatched ferocity to the Karnali Yaks. Known for his explosive lower-order hitting and lethal pace bowling, he is the backbone of the squad's tactical flexibility. Rising from humble beginnings, his journey is a testament to the raw grit that defines the Yaks.
+                    </p>
+<div class="mt-6 flex gap-4">
+<div class="bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded">
+<span class="block font-label-sm text-label-sm text-outline uppercase mb-1">Age</span>
+<span class="font-headline-md text-headline-md text-on-surface">28</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded">
+<span class="block font-label-sm text-label-sm text-outline uppercase mb-1">Batting</span>
+<span class="font-headline-md text-headline-md text-on-surface">Right-Hand</span>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant px-4 py-2 rounded">
+<span class="block font-label-sm text-label-sm text-outline uppercase mb-1">Bowling</span>
+<span class="font-headline-md text-headline-md text-on-surface">Right-Arm Fast</span>
+</div>
+</div>
+</div>
+<!-- Career Highlights (Spans 4 columns) -->
+<div class="md:col-span-4 glass-panel rounded-xl p-8 border-t-2 border-secondary">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 uppercase">Elite Milestones</h2>
+<ul class="flex flex-col gap-4">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">trophy</span>
+<div>
+<h4 class="font-body-md text-body-md font-bold text-on-surface">Fastest 50</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">vs. Lumbini Lions (2023)</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">sports_cricket</span>
+<div>
+<h4 class="font-body-md text-body-md font-bold text-on-surface">5-Wicket Haul</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">NPL Finals (2022)</p>
+</div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary mt-0.5">star</span>
+<div>
+<h4 class="font-body-md text-body-md font-bold text-on-surface">MVP of the Tournament</h4>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">National T20 Cup</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Stats Grid -->
+<h3 class="font-headline-lg text-headline-lg text-on-surface uppercase text-center mb-8 tracking-wide">Career <span class="text-secondary">Statistics</span></h3>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-4 mb-16">
+<!-- Stat Item 1 -->
+<div class="bg-primary-container/20 border border-primary/20 rounded-lg p-6 text-center hover:border-secondary transition-colors duration-300">
+<span class="block font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2 font-bold">Matches</span>
+<span class="block font-headline-xl text-headline-xl text-on-surface">84</span>
+</div>
+<!-- Stat Item 2 -->
+<div class="bg-primary-container/20 border border-primary/20 rounded-lg p-6 text-center hover:border-secondary transition-colors duration-300">
+<span class="block font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2 font-bold">Runs</span>
+<span class="block font-headline-xl text-headline-xl text-on-surface">1250</span>
+</div>
+<!-- Stat Item 3 -->
+<div class="bg-primary-container/20 border border-primary/20 rounded-lg p-6 text-center hover:border-secondary transition-colors duration-300">
+<span class="block font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2 font-bold">Wickets</span>
+<span class="block font-headline-xl text-headline-xl text-on-surface">112</span>
+</div>
+<!-- Stat Item 4 -->
+<div class="bg-primary-container/20 border border-primary/20 rounded-lg p-6 text-center hover:border-secondary transition-colors duration-300">
+<span class="block font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2 font-bold">Strike Rate</span>
+<span class="block font-headline-xl text-headline-xl text-on-surface">142.5</span>
+</div>
+<!-- Stat Item 5 -->
+<div class="bg-primary-container/20 border border-primary/20 rounded-lg p-6 text-center hover:border-secondary transition-colors duration-300 col-span-2 md:col-span-1">
+<span class="block font-label-sm text-label-sm text-primary uppercase tracking-widest mb-2 font-bold">Economy</span>
+<span class="block font-headline-xl text-headline-xl text-on-surface">7.2</span>
+</div>
+</div>
+<!-- Recent Performance Graph Area -->
+<div class="glass-panel rounded-xl p-8 max-w-4xl mx-auto">
+<div class="flex justify-between items-end border-b border-outline-variant pb-4 mb-6">
+<h3 class="font-headline-md text-headline-md text-on-surface uppercase">Last 5 Matches Form</h3>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary/10 px-3 py-1 rounded">T20 Format</span>
+</div>
+<!-- Simple CSS Bar Chart representation -->
+<div class="flex items-end justify-between h-48 gap-2 pt-4">
+<div class="flex flex-col items-center w-full group">
+<div class="w-full max-w-[40px] bg-primary/40 group-hover:bg-secondary/80 transition-colors rounded-t-sm relative h-[40%]" title="Match 1: 22 Runs">
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">22</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-outline-variant">M1</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full max-w-[40px] bg-primary/40 group-hover:bg-secondary/80 transition-colors rounded-t-sm relative h-[85%]" title="Match 2: 45 Runs">
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">45</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-outline-variant">M2</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full max-w-[40px] bg-primary/40 group-hover:bg-secondary/80 transition-colors rounded-t-sm relative h-[20%]" title="Match 3: 12 Runs">
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">12</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-outline-variant">M3</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full max-w-[40px] bg-primary/40 group-hover:bg-secondary/80 transition-colors rounded-t-sm relative h-[60%]" title="Match 4: 34 Runs">
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-on-surface opacity-0 group-hover:opacity-100 transition-opacity">34</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-outline-variant">M4</span>
+</div>
+<div class="flex flex-col items-center w-full group">
+<div class="w-full max-w-[40px] bg-secondary rounded-t-sm relative h-[100%] shadow-[0_0_15px_rgba(228,174,0,0.5)]" title="Match 5: 68 Runs">
+<span class="absolute -top-6 left-1/2 -translate-x-1/2 font-label-sm text-label-sm text-secondary font-bold">68*</span>
+</div>
+<span class="mt-2 font-label-sm text-label-sm text-secondary font-bold">M5</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="section-matches" class="page-section hidden">
+<!-- Hero Match Summary -->
+<section class="relative bg-primary-container py-20 px-margin-desktop hero-clip border-b-4 border-secondary overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
+</div>
+<div class="max-w-[1200px] mx-auto relative z-10">
+<div class="flex flex-col items-center justify-center text-center space-y-8">
+<div class="inline-block bg-secondary text-on-secondary px-6 py-1.5 font-label-sm text-[14px] uppercase rounded-full">Recent Result</div>
+<div class="flex flex-col md:flex-row items-center justify-between w-full max-w-4xl gap-12">
+<!-- Home Team -->
+<div class="flex flex-col items-center gap-4">
+<div class="p-4 bg-surface-container-highest rounded-xl border border-secondary/20 shadow-xl">
+<img alt="Karnali Yaks" class="w-32 h-32 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDU7kJiIZK4eanWyVMOC3LCuaUGDbTIFbA1K9u4U-eJ72-9-tj0YQXe_aU_3HSsKMM1ikmvbTxf98Xu_tT-CydfFxK95NMcn5OR4S_n1VI3KSmlimlfvVLXl5POM9LX1tnBdMH_UfqN89I3v_8ny6mttbuzSsVwqFi6eFRvqhhJHFYxQw_kSm4GN5_fyHb5Yr8mnBb-Vo3yeHlhsF-JWQ_VOQ1A8ZVpt4bAw7C3m_q7O3o-M9rYWn5KGFFJmt5oENjvAlxtMjdqPFQ">
+</div>
+<h2 class="font-headline-md text-headline-md uppercase text-on-primary-container">Karnali Yaks</h2>
+<div class="font-headline-xl text-headline-xl text-secondary">118/9</div>
+<p class="font-label-sm text-on-primary-container/70">(20 Overs)</p>
+</div>
+<div class="font-headline-xl text-headline-xl text-on-primary-container/20 italic">VS</div>
+<!-- Away Team -->
+<div class="flex flex-col items-center gap-4">
+<div class="p-4 bg-surface-container-highest rounded-xl border border-outline-variant/30 shadow-xl">
+<img alt="Janakpur Bolts" class="w-32 h-32 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8x84wYsOwTqlwzx6lutaGeqbFf_eoIGQ6d2WFkhPRn0CxJcHk1IkPlsYRCqxMx3Uanct6YPrqX52HR7-CjsGSgoZxypNCk1CpFrjLOVHuEG_A9qSqGslXP6tJtlgR5hXUCfmSMIYCZRSq956a88ceEan4OuhBpJe2Ewb1gI-XsIKtVfToOcKTRLFx3jgE2Qf76d1KWY1ze-GYnYr5Pc5m6KUQRbPX58qngVZsTKJv3XnDRKY1zFyEnJMfkoE6DRYgyaK4XaHu02k">
+</div>
+<h2 class="font-headline-md text-headline-md uppercase text-on-primary-container">Janakpur Bolts</h2>
+<div class="font-headline-xl text-headline-xl text-on-surface">119/8</div>
+<p class="font-label-sm text-on-primary-container/70">(19 Overs)</p>
+</div>
+</div>
+<div class="text-secondary-fixed-dim font-headline-md text-headline-md uppercase tracking-wider italic">Janakpur won by 2 wickets</div>
+</div>
+</div>
+</section>
+<!-- Match Tabs & Bento Content -->
+<section class="py-20 px-margin-desktop max-w-[1440px] mx-auto">
+<div class="flex gap-12 mb-12 border-b-2 border-surface-container">
+<button class="font-headline-md text-[20px] uppercase pb-4 text-secondary border-b-4 border-secondary transition-all">Fixtures</button>
+<button class="font-headline-md text-[20px] uppercase pb-4 text-outline hover:text-on-surface transition-all">Results</button>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Upcoming Fixtures (Main Stream) -->
+<div class="lg:col-span-8 space-y-6">
+<!-- Match Card 1 -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden group hover:bg-surface-container-high hover:border-secondary/50 transition-all duration-300">
+<div class="p-8">
+<div class="flex flex-col md:flex-row justify-between items-start mb-8">
+<div>
+<div class="font-label-sm text-secondary uppercase mb-3 flex items-center gap-2">
+<span class="w-2 h-2 bg-secondary rounded-full"></span>
+                                        Nepal Premier League • Dec 15
+                                    </div>
+<h3 class="font-headline-lg text-[28px] uppercase text-on-surface">Lumbini Lions vs Karnali Yaks</h3>
+<div class="flex items-center gap-2 text-outline mt-3">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+<span class="text-body-md">Tribhuvan University Cricket Ground, Kirtipur</span>
+</div>
+</div>
+<div class="mt-4 md:mt-0 md:text-right">
+<div class="font-headline-md text-[32px] text-on-surface">09:00</div>
+<div class="font-label-sm text-outline uppercase">Local Time</div>
+</div>
+</div>
+<div class="flex justify-between items-center pt-6 border-t border-outline-variant/30">
+<div class="flex -space-x-3">
+<div class="w-14 h-14 rounded-full border-4 border-surface-container-low bg-surface-variant flex items-center justify-center font-bold text-on-surface-variant shadow-lg">LL</div>
+<div class="w-14 h-14 rounded-full border-4 border-surface-container-low bg-secondary text-on-secondary flex items-center justify-center font-bold shadow-lg">KY</div>
+</div>
+<button class="border-2 border-secondary text-secondary px-10 py-3 font-bold uppercase rounded-lg hover:bg-secondary hover:text-on-secondary transition-all">Match Details</button>
+</div>
+</div>
+</div>
+<!-- Match Card 2 -->
+<div class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden group hover:bg-surface-container-high hover:border-secondary/50 transition-all duration-300">
+<div class="p-8">
+<div class="flex flex-col md:flex-row justify-between items-start mb-8">
+<div>
+<div class="font-label-sm text-secondary uppercase mb-3 flex items-center gap-2">
+<span class="w-2 h-2 bg-secondary rounded-full"></span>
+                                        Nepal Premier League • Dec 18
+                                    </div>
+<h3 class="font-headline-lg text-[28px] uppercase text-on-surface">Karnali Yaks vs Pokhara Avengers</h3>
+<div class="flex items-center gap-2 text-outline mt-3">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+<span class="text-body-md">Mulpani Cricket Stadium, Kathmandu</span>
+</div>
+</div>
+<div class="mt-4 md:mt-0 md:text-right">
+<div class="font-headline-md text-[32px] text-on-surface">13:30</div>
+<div class="font-label-sm text-outline uppercase">Local Time</div>
+</div>
+</div>
+<div class="flex justify-between items-center pt-6 border-t border-outline-variant/30">
+<div class="flex -space-x-3">
+<div class="w-14 h-14 rounded-full border-4 border-surface-container-low bg-secondary text-on-secondary flex items-center justify-center font-bold shadow-lg">KY</div>
+<div class="w-14 h-14 rounded-full border-4 border-surface-container-low bg-surface-variant flex items-center justify-center font-bold text-on-surface-variant shadow-lg">PA</div>
+</div>
+<button class="border-2 border-secondary text-secondary px-10 py-3 font-bold uppercase rounded-lg hover:bg-secondary hover:text-on-secondary transition-all">Match Details</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sidebar Content (Standings) -->
+<div class="lg:col-span-4 space-y-8">
+<div class="bg-surface-container-low rounded-xl border border-outline-variant/30 overflow-hidden shadow-2xl">
+<div class="p-6">
+<h3 class="font-headline-md text-headline-md uppercase text-secondary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined">table_chart</span>
+                                League Table
+                            </h3>
+<div class="overflow-x-auto">
+<table class="w-full text-left font-body-md">
+<thead class="border-b border-outline-variant/50 text-outline uppercase text-[11px] font-label-sm">
+<tr>
+<th class="pb-4 font-bold">Team</th>
+<th class="pb-4 text-center">P</th>
+<th class="pb-4 text-center">W</th>
+<th class="pb-4 text-center">Pts</th>
+<th class="pb-4 text-right">NRR</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr class="group hover:bg-surface-container-high transition-colors">
+<td class="py-4 font-bold text-on-surface">1. Janakpur</td>
+<td class="py-4 text-center text-on-surface-variant">4</td>
+<td class="py-4 text-center text-secondary">3</td>
+<td class="py-4 text-center font-bold text-on-surface">6</td>
+<td class="py-4 text-right text-outline text-[13px]">+0.450</td>
+</tr>
+<tr class="bg-primary/5 group hover:bg-primary/10 transition-colors">
+<td class="py-4 font-extrabold text-secondary">2. Karnali</td>
+<td class="py-4 text-center text-on-surface-variant">4</td>
+<td class="py-4 text-center text-secondary">2</td>
+<td class="py-4 text-center font-bold text-on-surface">4</td>
+<td class="py-4 text-right text-outline text-[13px]">+0.120</td>
+</tr>
+<tr class="group hover:bg-surface-container-high transition-colors">
+<td class="py-4 font-bold text-on-surface">3. Lumbini</td>
+<td class="py-4 text-center text-on-surface-variant">3</td>
+<td class="py-4 text-center text-secondary">2</td>
+<td class="py-4 text-center font-bold text-on-surface">4</td>
+<td class="py-4 text-right text-outline text-[13px]">-0.050</td>
+</tr>
+<tr class="group hover:bg-surface-container-high transition-colors">
+<td class="py-4 font-bold text-on-surface">4. Pokhara</td>
+<td class="py-4 text-center text-on-surface-variant">4</td>
+<td class="py-4 text-center text-secondary">1</td>
+<td class="py-4 text-center font-bold text-on-surface">2</td>
+<td class="py-4 text-right text-outline text-[13px]">-0.320</td>
+</tr>
+</tbody>
+</table>
+</div>
+<a class="block text-center mt-6 py-3 bg-surface-container rounded-lg text-secondary uppercase font-bold text-label-sm hover:bg-surface-container-highest transition-colors" href="#">View Full Standings</a>
+</div>
+</div>
+<!-- Fan Poll -->
+<div class="bg-primary-container p-8 rounded-xl border border-secondary/20 relative overflow-hidden group shadow-2xl">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rotate-45 translate-x-16 -translate-y-16"></div>
+<h4 class="font-headline-md text-[20px] uppercase mb-4 text-on-primary-container">Player of the Match Prediction</h4>
+<p class="text-on-primary-container/70 text-sm mb-6">Who will be the standout performer against Lumbini Lions?</p>
+<div class="space-y-3">
+<button class="w-full text-left p-4 bg-surface-container-lowest/30 rounded-lg border border-on-primary-container/20 hover:border-secondary hover:text-secondary transition-all flex justify-between items-center group">
+<span class="font-bold text-on-primary-container group-hover:text-secondary">Shikhar Dhawan</span>
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded text-[10px] font-bold uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vote</span>
+</button>
+<button class="w-full text-left p-4 bg-surface-container-lowest/30 rounded-lg border border-on-primary-container/20 hover:border-secondary hover:text-secondary transition-all flex justify-between items-center group">
+<span class="font-bold text-on-primary-container group-hover:text-secondary">Sompal Kami</span>
+<span class="bg-secondary text-on-secondary px-3 py-1 rounded text-[10px] font-bold uppercase opacity-0 group-hover:opacity-100 transition-opacity">Vote</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Detailed Scorecard (Last Match) -->
+<section class="bg-surface-container-lowest py-24 px-margin-desktop border-t-2 border-secondary/20">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex items-center gap-6 mb-16">
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface">Match Analysis <span class="text-secondary italic">vs Janakpur Bolts</span></h2>
+<div class="flex-grow h-px bg-outline-variant/30"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Batting Leaders -->
+<div class="bg-surface-container rounded-2xl p-8 border border-outline-variant/30 shadow-xl">
+<div class="flex items-center justify-between mb-10 pb-4 border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Top Batsmen</h3>
+<span class="material-symbols-outlined text-secondary">sports_cricket</span>
+</div>
+<div class="space-y-8">
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 bg-surface-container-highest overflow-hidden rounded-xl border border-secondary/30 ring-2 ring-secondary/10 group-hover:ring-secondary/30 transition-all">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4Tt9k58Hj3ihrjnxe60efVfqGZra109BoLlfOpj7Svt7co_aeYg2P9bO7xDnLWFcjwQlrVjvk6Tuge_kvnpQ67lDJz6NNwvsuToce3QVxHG0y9gItihUL-r3zn8VZys48QLZPf_QfW4NR7ORO_faGazsS3WF8BATef8CZe8tQaQNwuhsSejqs3y8aNuR7Fe5V6q0PZz-Lcfrqk6vLp4Me2CqNny5PUAG0N-h9dQzkgJPOJ429uB66lnxy3IGWRYR6Y07mtjlT_K8">
+</div>
+<div>
+<div class="font-bold text-lg uppercase text-on-surface group-hover:text-secondary transition-colors">Dev Khanal</div>
+<div class="font-label-sm text-outline mt-1">42 (38) • 4x4, 1x6</div>
+</div>
+</div>
+<div class="font-headline-md text-[36px] text-secondary">42</div>
+</div>
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 bg-surface-container-highest rounded-xl border border-outline-variant/50"></div>
+<div>
+<div class="font-bold text-lg uppercase text-on-surface group-hover:text-secondary transition-colors">Sompal Kami</div>
+<div class="font-label-sm text-outline mt-1">28 (15) • 2x4, 2x6</div>
+</div>
+</div>
+<div class="font-headline-md text-[36px] text-on-surface-variant">28</div>
+</div>
+</div>
+</div>
+<!-- Bowling Leaders -->
+<div class="bg-surface-container rounded-2xl p-8 border border-outline-variant/30 shadow-xl">
+<div class="flex items-center justify-between mb-10 pb-4 border-b border-outline-variant/30">
+<h3 class="font-headline-md text-headline-md uppercase text-on-surface">Top Bowlers</h3>
+<span class="material-symbols-outlined text-secondary">sports_baseball</span>
+</div>
+<div class="space-y-8">
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 bg-surface-container-highest rounded-xl border border-outline-variant/50"></div>
+<div>
+<div class="font-bold text-lg uppercase text-on-surface group-hover:text-secondary transition-colors">Sushan Bhari</div>
+<div class="font-label-sm text-outline mt-1">4.0 - 0 - 22 - 3</div>
+</div>
+</div>
+<div class="font-headline-md text-[36px] text-secondary">3/22</div>
+</div>
+<div class="flex items-center justify-between group">
+<div class="flex items-center gap-5">
+<div class="w-16 h-16 bg-surface-container-highest rounded-xl border border-outline-variant/50"></div>
+<div>
+<div class="font-bold text-lg uppercase text-on-surface group-hover:text-secondary transition-colors">Sompal Kami</div>
+<div class="font-label-sm text-outline mt-1">4.0 - 0 - 28 - 2</div>
+</div>
+</div>
+<div class="font-headline-md text-[36px] text-on-surface-variant">2/28</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="section-standings" class="page-section hidden">
+<!-- Hero Background -->
+<div class="absolute inset-0 z-0 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-background/40 via-background/80 to-background z-10"></div>
+<img alt="A powerful, majestic yak standing in a snowy Himalayan mountain landscape at dusk. The scene features epic, cinematic lighting with a deep blue and gold color palette, matching the Karnali Yaks brand." class="w-full h-[614px] object-cover object-top opacity-40 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEGCHRUdVHxBRsUBF3vYHOzaMJYCqisHhy5FbZcMICUGdkFam4-OVm_fIJS3se1ru5kGJp3pww8GA5eqs4zek3ROdDixkx1Jk4pZNp2hDmqYblGThTn-BHaPPGK1hyXVRe_f38l-0BIRaPy6ieF_Fq12gliY_Et7FxydFqUG3ZTwVmh2UbXiYqIOTeLEQHW1d1TPBYShSfRg4D58nKk9nEC0LYvQ_4IJ47KJurhBmFrdke0f-Scwk8MqEtfVyQhhKEJdhwNFKEZgs">
+</div>
+<!-- Standings Content -->
+<div class="relative z-20 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-20">
+<!-- Header Section -->
+<div class="mb-12 border-t-2 border-secondary pt-6 inline-block">
+<h2 class="text-label-sm font-label-sm text-secondary uppercase tracking-widest mb-2">Nepal Premier League 2024</h2>
+<h1 class="text-headline-xl font-headline-xl italic uppercase tracking-tighter text-on-surface drop-shadow-2xl">
+                    LEAGUE <span class="metallic-text">STANDINGS</span>
+</h1>
+</div>
+<!-- Standings Table Container -->
+<div class="glass-panel rounded-xl overflow-hidden shadow-2xl">
+<div class="overflow-x-auto">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-secondary"></div><table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-high/50 border-b border-outline-variant/30 text-label-sm font-label-sm text-on-surface-variant uppercase tracking-wider">
+<th class="p-4 md:p-6 w-16 text-center">Pos</th>
+<th class="p-4 md:p-6">Club</th>
+<th class="p-4 md:p-6 text-center w-16">P</th>
+<th class="p-4 md:p-6 text-center w-16">W</th>
+<th class="p-4 md:p-6 text-center w-16">L</th>
+<th class="p-4 md:p-6 text-center w-16 hidden sm:table-cell">NR</th>
+<th class="p-4 md:p-6 text-center w-20 text-secondary font-bold">Pts</th>
+<th class="p-4 md:p-6 text-right w-24">NRR</th>
+</tr>
+</thead>
+<tbody class="text-body-md font-body-md">
+<!-- Row 1 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-high/40 transition-colors group">
+<td class="p-4 md:p-6 text-center font-label-sm text-on-surface-variant group-hover:text-on-surface">1</td>
+<td class="p-4 md:p-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">shield</span>
+</div>
+<span class="font-bold text-on-surface tracking-wide">Kathmandu Kings</span>
+</div>
+</td>
+<td class="p-4 md:p-6 text-center font-label-sm">8</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-tertiary">6</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-error">1</td>
+<td class="p-4 md:p-6 text-center font-label-sm hidden sm:table-cell">1</td>
+<td class="p-4 md:p-6 text-center font-headline-md text-on-surface">13</td>
+<td class="p-4 md:p-6 text-right font-label-sm text-tertiary">+1.452</td>
+</tr>
+<!-- Row 2 (Karnali Yaks - Highlighted) -->
+<tr class="border-b border-secondary/30 bg-secondary/5 yak-glow relative group">
+<td class="p-4 md:p-6 text-center font-label-sm text-secondary font-bold">2</td>
+<td class="p-4 md:p-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded bg-surface border border-secondary flex items-center justify-center shadow-[0_0_10px_rgba(255,202,69,0.3)]">
+<img alt="A minimalist, stylized icon of a powerful yak head facing forward, rendered in deep navy and bright metallic gold. The design is aggressive and athletic, suitable for a professional sports team logo, placed against a transparent background." class="w-8 h-8 object-contain" data-alt="A minimalist, stylized icon of a powerful yak head facing forward, rendered in deep navy and bright metallic gold. The design is aggressive and athletic, suitable for a professional sports team logo, placed against a transparent background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVzPyy1DFurPHUBz8fhGPxK5DN2PcAq4wq7CFx2XEhIFwev4jh-JBMKg9ol-WUdZfj5qfTOj1CqGJZE6-qt4ljqjKIc77bLmWkX2D-_CBUZ5OXnvNgZAYuZIchCaxd9IPqxlgS3bvnR1GPEoek8KrRNpxApZ2mS-h0bBCpCs2rwWNPzCJiXbBK3s64JBXPW1lGp5LpVem1cRaTJfgcXS_0Mifuz9LKTLmwa6-8j_00PQ0qoKS8RICFa7H_u9G2Ug0Fovhcu5wJQ7s">
+</div>
+<span class="text-headline-md font-headline-md font-bold text-secondary italic tracking-tight">KARNALI YAKS</span>
+</div>
+</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-on-surface">8</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-tertiary font-bold">5</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-error">2</td>
+<td class="p-4 md:p-6 text-center font-label-sm hidden sm:table-cell text-on-surface">1</td>
+<td class="p-4 md:p-6 text-center font-headline-md text-secondary">11</td>
+<td class="p-4 md:p-6 text-right font-label-sm text-tertiary font-bold">+0.890</td>
+</tr>
+<!-- Row 3 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-high/40 transition-colors group">
+<td class="p-4 md:p-6 text-center font-label-sm text-on-surface-variant group-hover:text-on-surface">3</td>
+<td class="p-4 md:p-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">local_fire_department</span>
+</div>
+<span class="font-bold text-on-surface tracking-wide">Pokhara Rhinos</span>
+</div>
+</td>
+<td class="p-4 md:p-6 text-center font-label-sm">8</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-tertiary">4</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-error">3</td>
+<td class="p-4 md:p-6 text-center font-label-sm hidden sm:table-cell">1</td>
+<td class="p-4 md:p-6 text-center font-headline-md text-on-surface">9</td>
+<td class="p-4 md:p-6 text-right font-label-sm text-tertiary">+0.120</td>
+</tr>
+<!-- Row 4 -->
+<tr class="border-b border-outline-variant/20 hover:bg-surface-container-high/40 transition-colors group">
+<td class="p-4 md:p-6 text-center font-label-sm text-on-surface-variant group-hover:text-on-surface">4</td>
+<td class="p-4 md:p-6">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center border border-outline-variant/50">
+<span class="material-symbols-outlined text-[20px] text-on-surface-variant">water_drop</span>
+</div>
+<span class="font-bold text-on-surface tracking-wide">Lalitpur Patriots</span>
+</div>
+</td>
+<td class="p-4 md:p-6 text-center font-label-sm">8</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-tertiary">4</td>
+<td class="p-4 md:p-6 text-center font-label-sm text-error">4</td>
+<td class="p-4 md:p-6 text-center font-label-sm hidden sm:table-cell">0</td>
+<td class="p-4 md:p-6 text-center font-headline-md text-on-surface">8</td>
+<td class="p-4 md:p-6 text-right font-label-sm text-error">-0.450</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Legend -->
+<div class="bg-surface-container-lowest/80 p-4 border-t border-outline-variant/30 flex flex-wrap gap-6 text-label-sm font-label-sm text-on-surface-variant">
+<div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full bg-secondary"></span> Qualification to Playoffs</div>
+<div class="flex gap-4 ml-auto">
+<span><strong class="text-on-surface">P</strong>: Played</span>
+<span><strong class="text-on-surface">W</strong>: Won</span>
+<span><strong class="text-on-surface">L</strong>: Lost</span>
+<span class="hidden sm:inline"><strong class="text-on-surface">NR</strong>: No Result</span>
+<span><strong class="text-on-surface">NRR</strong>: Net Run Rate</span>
+</div>
+</div>
+</div>
+<!-- Call to Action / Promo -->
+<div class="mt-16 bg-gradient-to-br from-surface-container-high to-surface-container border border-outline-variant/50 rounded-xl p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-8 shadow-2xl relative overflow-hidden">
+<!-- Abstract BG pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#FFD700 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="z-10 text-center md:text-left">
+<h3 class="text-headline-lg font-headline-lg italic font-bold text-on-surface mb-2 tracking-tight">SECURE YOUR SEAT.</h3>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl">The playoffs are approaching. Don't miss the Yaks in action at the high-altitude fortress.</p>
+</div>
+<div class="z-10 flex gap-4">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded font-headline-md text-headline-md italic uppercase tracking-wider hover:bg-secondary-container transition-colors shadow-[0_4px_14px_0_rgba(255,202,69,0.39)]">
+                        Buy Tickets
+                    </button>
+<button class="border border-outline px-8 py-4 rounded font-headline-md text-headline-md italic uppercase tracking-wider text-on-surface hover:bg-surface-variant transition-colors">
+                        View Schedule
+                    </button>
+</div>
+</div>
+</div>
+</div>
+<div id="section-shop" class="page-section hidden">
+<!-- Hero Section: Featured 2024 Home Kit -->
+<section class="relative h-[716px] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="A cinematic stadium shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTpNPy0ththoUhaj4QUkbBmNucb9L_vm_rmLYdnJ-mjO2IHZvs0NR_TKnxWGzWrWqqire_wsNx59Poyu14U_vWQHZ3dfUEkCmzUZyvckiaBSMBQVtyw112cc5LIlFGxtNVRfS3_KbtcBauzIX0-IUDGqpyrqYS76ZyPbGGTYI71fWospKnBgoFw9yChJoqXEJUl1DcvC5GMRawKrdV3EGXIV4yLeIC5G9NqsHUVtAHJnm1j5r9902q2mltY9wnWHQz2esMWenjf9U">
+<div class="absolute inset-0 hero-scrim"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="max-w-2xl">
+<span class="text-tertiary font-label-caps bg-tertiary/10 px-4 py-2 rounded mb-6 inline-block border border-tertiary/20">2024 SEASON DROP</span>
+<h1 class="font-display-hero text-headline-lg md:text-headline-xl text-on-surface mb-6 leading-tight uppercase">2024 HOME<br><span class="text-secondary">ELITE KIT</span></h1>
+<p class="font-body-lg text-on-surface-variant mb-8 max-w-lg">Engineered for high-altitude peak performance. The official 2024 home jersey features moisture-wicking technology and the iconic mountain grit pattern.</p>
+<div class="flex gap-gutter">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded font-headline-md text-sm font-bold uppercase transition-transform active:scale-95 hover:bg-secondary-fixed-dim">Shop Now</button>
+<button class="border border-outline text-on-surface px-10 py-4 rounded font-headline-md text-sm font-bold uppercase hover:bg-surface-bright transition-all">Learn More</button>
+</div>
+</div>
+</div>
+<!-- Absolute positioned product cut-out style element -->
+<div class="absolute right-margin-desktop bottom-0 hidden lg:block h-[90%] transform translate-y-12">
+<img class="h-full object-contain drop-shadow-[0_20px_50px_rgba(255,202,69,0.15)]" data-alt="Elite jersey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCI_l_-UAItp913brwCc95FV1rwXwMi6bjOa_lHT4qCXqd9njjR0fAvxdL9kcWSRX77RbuxJLIyynliaFh3u-6mS-ELgmPiis8469vrbjr8YE6UcxYMfL8lATKqU1zQBh57w6CpSGqQzrT9sN1LauJWqTuKUTylEQCAm8FEzDAiSPDutM8Th8zVNOEtFykVwsY10aXTbXcMPyMzlODW2yh6ZrBOX-Y-PpVeYxPrx_ljl7RtayyBFzV4dY86RP9FqoWc5TcNJxAxdCU">
+</div>
+</section>
+<!-- Product Grid & Filters -->
+<section class="py-20 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-gutter">
+<!-- Sidebar Filters -->
+<aside class="w-full md:w-64 flex-shrink-0">
+<div class="sticky top-28 space-y-8">
+<div>
+<h3 class="font-headline-md text-lg font-bold text-primary mb-4 uppercase border-b border-outline-variant pb-2">Category</h3>
+<ul class="space-y-3 font-label-caps text-on-surface-variant">
+<li class="flex items-center gap-2 text-primary cursor-pointer">
+<span class="w-4 h-4 rounded-sm border border-primary bg-primary"></span> All Products
+                                </li>
+<li class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors">
+<span class="w-4 h-4 rounded-sm border border-outline"></span> Team Kits
+                                </li>
+<li class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors">
+<span class="w-4 h-4 rounded-sm border border-outline"></span> Training Wear
+                                </li>
+<li class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors">
+<span class="w-4 h-4 rounded-sm border border-outline"></span> Accessories
+                                </li>
+<li class="flex items-center gap-2 cursor-pointer hover:text-primary transition-colors">
+<span class="w-4 h-4 rounded-sm border border-outline"></span> Memorabilia
+                                </li>
+</ul>
+</div>
+<div>
+<h3 class="font-headline-md text-lg font-bold text-primary mb-4 uppercase border-b border-outline-variant pb-2">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full accent-primary bg-surface-container-high h-1 appearance-none cursor-pointer rounded-full" type="range">
+<div class="flex justify-between font-label-caps text-xs">
+<span>NPR 500</span>
+<span>NPR 15,000+</span>
+</div>
+</div>
+</div>
+<div class="p-6 bg-surface-container rounded-lg border border-outline-variant/30">
+<h4 class="font-headline-md text-sm font-bold mb-2 text-secondary">FAN CLUB EXCLUSIVE</h4>
+<p class="font-body-md text-on-surface-variant text-xs mb-4">Get 15% off all merchandise with an official membership.</p>
+<button class="w-full py-2 bg-transparent border border-secondary text-secondary font-label-caps text-[10px] rounded uppercase hover:bg-secondary hover:text-on-secondary transition-all">Join Now</button>
+</div>
+</div>
+</aside>
+<!-- Product Grid -->
+<div class="flex-grow">
+<div class="flex justify-between items-end mb-8">
+<h2 class="font-headline-lg text-3xl uppercase">The <span class="text-primary">Collection</span></h2>
+<span class="font-label-caps text-outline text-xs">Showing 24 products</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Product Card 1 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Elite Fan Cap" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2_QahG4YHTQ0jp6Av7aSXNQCn8fv7UebRnp8INXux6Qx56JAvA0s_-5AoFg5rAtIJxOqMLpIbK0UFwfL6kXHeG_nRHGAy8FdxsjX9PFViM-CubBuNb_TGmTqCUwNNE9_2tdhmMFAWFThmTJ6V7TKI8eZ5TfXwGeG2xZGlmMNyEA03IUJQdaLxfUtvccLUn-pQlCkPbdg_8EEYBsVTrJLmjVTuXo_tnEyL0RFK6ich4ChS5lE208CK9eXYEMclxv0H4hbkKz2Y2rY">
+<div class="absolute top-2 right-2 bg-primary text-on-primary font-label-caps px-2 py-1 text-[10px] rounded-sm">NEW</div>
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">Elite Fan Cap</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 1,450</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+<!-- Product Card 2 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Training Tee" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6R2haPBg2gja5yT3POSoGcD2rqihORXhdJ59h0QwUdhwiFV8bWELis9cwOqOvhapLZpoN2JV2HZmXrLSmKp0jQGACuDemOAQ9Mhko18NB7G5QlbOhvERlgRQqxySQWccqtLemXe3jYjNp6vaVnYDb9vfqy66VTwKrbG4xJoc13WO0YN7zt8x1EZS28hdwkAfk36MAy3mTy7hRkoAuGe3py6OhhRkVz_ZLn2ihIOz8_lnE9qmouygQl-HYdibcgB8HRe_nsFLtMOE">
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">Legacy Training Tee</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 2,200</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+<!-- Product Card 3 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Home Kit" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9sq9V-VjunzaQgmhZMxYUgMXpp6NeB0vYaq8XalGfEoWq1AEusOVmKGQv8SI8w-Qv45gTJ9jUY39ce__jiG3Exy8G0CI8jjU4RITVU_7NfjoVo1ZwWo4iFjouStBvaYpioYNSrq555hD46n59Q4xgkDhwtu_rB5RsKe5HTzYRPEtMN4ahxMg6hkBihqlZobBqJCyJAR9ghMvLA2tMKtIKMJB8dC6G_1e3tcsiHXFGKCjCFkxQl87sqlXCoVfHANvbSQbGbdGo0Xc">
+<div class="absolute top-2 right-2 bg-error text-on-error font-label-caps px-2 py-1 text-[10px] rounded-sm">BEST SELLER</div>
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">2024 Home Kit</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 4,500</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+<!-- Product Card 4 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Trainers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSsy-ylABPatHlLzk_-MuEgHqDNSKGhy7tOYXPe7_FV8PxZFuA0sgtgTNqSSl-AnypZ3MHfigS7qWmbu5JTrWyWA30efTPlrMbGgexI_12NRLOGn8i7wwo50MwgkhXZbz1vSN7NhFOgBT0HYFa_SHdE0ysccUT71EQde43Y8YV9hppVn9u8tx-C2ttOO1kKMI59A7uB5Fr7c74qtaAwaWkzAxxspkbxL7Kb06maS1rx2h1hQvEaRGnPRD9KBbKtScCJC3eyL_AsP4">
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">Mountain Grip Trainers</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 8,900</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+<!-- Product Card 5 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Gear Bag" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7um8orjG6x1zMbNH1sYzKjYuul5840VYYJozDLdTnkzl9OvmC5gz5CcvqSSl4Bwc1nKX7O4XOd19gCPwIlUPkecEl4zEzFb53KlmsndFZBAGpiF135g4EJsK1tdqt6UNZDUI1OQvulOJtaBJivWEsF2spHxh5X3Fa9wsiUBxRbsbjhQ6yWmiOUiIuKGKHH8LpByr54PFwPCZoWb-LYFQdmzj5wi3kPPL2seV9MpREnuXHgQcmWv4SZC3OlpmcXQlOnz6zv3fsHvc">
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">Pro Squad Gear Bag</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 3,800</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+<!-- Product Card 6 -->
+<div class="group relative bg-surface-container-low rounded-xl p-4 transition-all duration-300 card-hover border border-outline-variant/20">
+<div class="aspect-square bg-surface-container-lowest rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Signed Ball" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfIoXgUGfxetAVuxjbihTtQkXjfgk29mwC9V9FYiN3nkI4BN4E3_r66s1_FkE4DFcVs8c4ys69BfN0KXwmfs04-ughFit6jSJPwHavssgrnN7NFI-f3s8mHfACn1Bb93NWa-ZETnHNOR5rObLHuZTfK8nSSDpKQP9THh_52Jz0xR_tmkn230_jgpFW-WpouNLPKhPXUVz2XByHWoiQoanGPVhw_r15uIwEm8deeZwSGTvtXJPLnvPTJvx6RliS8oOa8ZBGXotyKUg">
+</div>
+<h4 class="font-headline-md text-body-md font-bold mb-1 group-hover:text-primary transition-colors uppercase">Signed Match Ball</h4>
+<p class="text-tertiary font-bold text-lg mb-4">NPR 12,500</p>
+<button class="w-full py-3 bg-primary-container text-on-primary-container rounded font-label-caps text-xs uppercase hover:bg-primary hover:text-on-primary transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">shopping_cart</span> Add to Cart
+                            </button>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-16 flex justify-center gap-4">
+<button class="w-12 h-12 rounded border border-primary text-primary flex items-center justify-center hover:bg-primary hover:text-on-primary transition-all">1</button>
+<button class="w-12 h-12 rounded border border-outline text-outline flex items-center justify-center hover:border-primary hover:text-primary transition-all">2</button>
+<button class="w-12 h-12 rounded border border-outline text-outline flex items-center justify-center hover:border-primary hover:text-primary transition-all">3</button>
+<button class="w-12 h-12 rounded border border-outline text-outline flex items-center justify-center hover:border-primary hover:text-primary transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="py-24 bg-surface-container-low relative overflow-hidden">
+<div class="absolute inset-0 opacity-5">
+<div class="w-full h-full" style="background-image: radial-gradient(circle at 2px 2px, #a8c8ff 1px, transparent 0); background-size: 40px 40px;"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto text-center">
+<h2 class="font-headline-lg text-4xl uppercase mb-4">NEVER MISS A <span class="text-secondary">DROP</span></h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mb-10">Sign up for early access to limited edition kits and exclusive fan merchandise. The Yaks are coming.</p>
+<form class="max-w-xl mx-auto flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-surface-container-lowest border-outline-variant/30 border px-6 py-4 rounded font-label-caps focus:border-primary focus:ring-0 text-on-surface" placeholder="ENTER YOUR EMAIL" type="email">
+<button class="bg-primary text-on-primary px-10 py-4 rounded font-headline-md text-sm font-bold uppercase hover:bg-primary-fixed-dim transition-all" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</div>
+<div id="section-news" class="page-section hidden">
+<!-- Hero Featured News Section -->
+<section class="relative w-full h-[600px] flex items-end overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A cinematic stadium at night with intense lights, in dark blue and gold tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnXytHsy4GXsdIe4fNIE1iRiDcCl6V6jOqOQH5Rd7gYld_oTdlcodbm-lDFtBhzrLNPmk-n1GNk1P-X964xzpPYac45q0gEdyo9F4AXHKs-eXLTC1tAkg-ZDxPjHetWx_of5qaiE8rRBXCuvINyg23KsTAHUR73LZWkFK_hNMKIVQqH5_qt9uEyP01E0LXFmus43GpTK327EHvVzkPY4vNDkdMuaRC0zz2GdDCkrNtc-u9Cm61daWRlJX4lJ83mLEM-2C7nMdCOPM">
+<div class="absolute inset-0 yaks-gradient-scrim"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-margin-desktop pb-20 w-full">
+<span class="inline-block bg-primary text-on-primary font-label-sm px-4 py-1 mb-6 rounded-xl">FEATURED REPORT</span>
+<h1 class="font-headline-xl text-headline-xl max-w-4xl text-on-background uppercase leading-none mb-6">
+                    Yaks Dominate Pokhara: A Masterclass in Resilience
+                </h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mb-8">
+                    Relive the breathtaking victory as our bowling unit dismantled the opposition under the stadium lights, securing a spot in the finals.
+                </p>
+<div class="flex gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 font-bold uppercase text-body-md rounded-xl hover:bg-primary-fixed-dim transition-all">
+                        Read Full Story
+                    </button>
+<button class="border border-outline text-on-surface px-8 py-4 font-bold uppercase text-body-md rounded-xl hover:bg-surface-bright transition-all">
+                        Watch Highlights
+                    </button>
+</div>
+</div>
+</section>
+<!-- Category Filter Bar -->
+<div class="bg-surface-container py-6 sticky top-20 z-40 border-b border-outline-variant">
+<div class="max-w-7xl mx-auto px-margin-desktop flex items-center justify-between overflow-x-auto no-scrollbar">
+<div class="flex gap-8 whitespace-nowrap">
+<button class="font-label-sm text-primary border-b-2 border-primary pb-1">All Updates</button>
+<button class="font-label-sm text-outline hover:text-on-surface transition-colors">Match Reports</button>
+<button class="font-label-sm text-outline hover:text-on-surface transition-colors">Team News</button>
+<button class="font-label-sm text-outline hover:text-on-surface transition-colors">Fan Zone</button>
+<button class="font-label-sm text-outline hover:text-on-surface transition-colors">Interviews</button>
+</div>
+<div class="hidden md:flex gap-4 items-center">
+<span class="text-outline font-label-sm">Sort By:</span>
+<select class="bg-transparent text-primary border-none font-label-sm focus:ring-0 cursor-pointer">
+<option class="bg-surface-container">Newest First</option>
+<option class="bg-surface-container">Oldest First</option>
+<option class="bg-surface-container">Most Popular</option>
+</select>
+</div>
+</div>
+</div>
+<!-- News Bento Grid -->
+<section class="max-w-7xl mx-auto px-margin-desktop py-20">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Card (Team News) -->
+<div class="md:col-span-8 group cursor-pointer">
+<div class="relative overflow-hidden bg-surface-container rounded-xl border border-outline-variant h-full flex flex-col hover:border-primary/50 transition-colors">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Players huddled together during practice." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-ll5dI5Kk32xuOfSdEfY_1HEuxe7i36yRMoGMQJ0Z8UNByn6Cv-1bjjIxYl7KbmefbR1cFx1Xg2-VJbI91Ekry5n_VBC8r_8NR2D_v43qaeIvPi9WOYnmgSSQ78YZQKHcPUpcKk_BPUFYimtGZg5O9Csd6OaNjFGGqZSuDkW2zUuLEBERZVtfCBc-i6v9628YPwKyYSQaCu1p2a3PwIHZpt_iiN8bc0poYt1bu-xqAk-qFgVFZnNoAZRCbxEvy5dNF0d08c-HZso">
+<div class="absolute top-4 right-4 bg-primary-container text-on-primary-container px-3 py-1 font-label-sm rounded-lg">Team News</div>
+</div>
+<div class="p-8 flex-grow">
+<h3 class="font-headline-md text-headline-md uppercase mb-4 group-hover:text-primary transition-colors">Squad Training Intensifies Ahead of NPL Opener</h3>
+<p class="text-on-surface-variant line-clamp-2">Coach signals shifts in starting lineup as the team acclimatizes to the high-altitude conditions of the mountain camp.</p>
+<div class="mt-8 flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center font-bold text-on-primary">KY</div>
+<div>
+<p class="text-on-surface font-bold text-sm">Official Media</p>
+<p class="text-outline text-xs uppercase font-label-sm">2 Hours Ago</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Vertical Card (Fan Zone) -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-primary-container rounded-xl h-full p-px">
+<div class="bg-surface-container h-full flex flex-col p-8 rounded-[calc(0.5rem-1px)] border border-primary/20">
+<span class="material-symbols-outlined text-primary text-5xl mb-6">groups</span>
+<span class="font-label-sm text-primary mb-2">Fan Zone</span>
+<h3 class="font-headline-md text-[28px] leading-tight uppercase mb-6">New Season Jersey Unveiling This Friday</h3>
+<p class="text-on-surface-variant mb-auto">Be the first to witness the 'Mountain Grit' collection. Join the live stream at the Kathmandu Mall.</p>
+<div class="mt-8 pt-8 border-t border-outline-variant flex justify-between items-center group-hover:text-primary transition-colors">
+<span class="font-label-sm font-bold uppercase">Join Event</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary Grid Items -->
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant transition-all hover:border-primary/50">
+<img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Athletic portrait of a player." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0tstVVhO8stGRl10zX4crxFlwyOIQGu9TFEruivN8ZNWEnRfDuLNdSaW74zsUIQiq9H95QvAf41V4lay0s7yNAy4tyNuOw76zqvQ6ugvpB2i-Vm1g1qXZwEInCxvdEZTfi24gh980_QEDW4znoeZO2q_BzWD7uGqy0gdcIFX-zLfCCZnuuHyN1cRBXZwGC2s6UgxX7WD1_2Jg9eDiCIuNuJnec1QLf4NfTYmrydTm1FCro4jFJ-1QHbWAI-kj1GxprlUVjVsJ8G0">
+<div class="p-6">
+<span class="font-label-sm text-primary text-[10px] mb-2 block uppercase">Analysis</span>
+<h4 class="font-headline-md text-[20px] uppercase group-hover:text-primary transition-colors mb-4">Player Profile: The Rise of the Captain</h4>
+<p class="text-outline text-sm line-clamp-3">A deep dive into the statistics and leadership style that has transformed the Yaks into a dominant force.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant transition-all hover:border-primary/50">
+<img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Himalayan mountain range." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeAqLmMTyBQ7kpxNF-g2IDHv6mOpMoObvrZ0xXXXDelSyvgdL_tUe8mUFDS9FvIVcpPNFkOao9OQg5HqecG6OEqSY964iO9MbkLMpTle69v25D6YH8UkSH6t9A-pHXg7hsjErCp1h4sYz9sW0ySbHCu77o4z5abT1F2SFjIr8dXipB2GdqkCvabvd7sbIwcU_hVxrz1qGZ7i2giCzWrhtbd7VbHt0YVuLLvZixHqVLPw-ZP-Sugm0dA-VthxyCl3tgpqNrH6Y0af4">
+<div class="p-6">
+<span class="font-label-sm text-primary text-[10px] mb-2 block uppercase">Community</span>
+<h4 class="font-headline-md text-[20px] uppercase group-hover:text-primary transition-colors mb-4">Grassroots: Yaks Cricket Academy Opens</h4>
+<p class="text-outline text-sm line-clamp-3">Investing in the future of Nepali cricket through world-class training facilities in the Karnali region.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-4 group cursor-pointer">
+<div class="bg-surface-container rounded-xl overflow-hidden border border-outline-variant transition-all hover:border-primary/50">
+<img class="w-full h-48 object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Close-up of a cricket ball." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA48p8T-7xwOmCkmUg-7my4UUnYqIQuvyAlDqeLr2RlkdhVPCudtsWQf0ADQWOfP91f8bomqvjpit7JlySu1mUVQxCxSDnaMVjP8DO1hDAfy4mmk6zwfcvibxKw2szDXW0dX7aNL95tT5GDKlDXyn8pdNQcZa0hbSdcJdRHKoKw5oGVMXjR3T_iubIAMyfeFur9aiBcC3Xu8wsibCOH9vyogs2dcQx4rb70C-pUeIr88HwrLRhlnuOEjYjigqU7vg_xqQ7N-H7PtBM">
+<div class="p-6">
+<span class="font-label-sm text-primary text-[10px] mb-2 block uppercase">Partner News</span>
+<h4 class="font-headline-md text-[20px] uppercase group-hover:text-primary transition-colors mb-4">Global Brand Partner Joins the Herd</h4>
+<p class="text-outline text-sm line-clamp-3">A major sponsorship deal set to elevate the franchise's global commercial presence.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="mt-20 text-center">
+<button class="group flex flex-col items-center mx-auto">
+<span class="font-label-sm text-outline group-hover:text-primary transition-colors mb-4 uppercase">Discover More Updates</span>
+<span class="material-symbols-outlined text-primary animate-bounce text-4xl">keyboard_double_arrow_down</span>
+</button>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-surface-container-high py-24 border-y border-outline-variant">
+<div class="max-w-7xl mx-auto px-margin-desktop flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="max-w-xl">
+<h2 class="font-headline-lg text-on-background uppercase mb-4">Stay in the Herd</h2>
+<p class="font-body-lg text-on-surface-variant">Get exclusive team announcements, early ticket access, and fan-only merchandise drops delivered straight to your inbox.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+<input class="bg-surface-container-low border border-outline-variant text-on-surface px-6 py-4 rounded-xl focus:border-primary focus:ring-1 focus:ring-primary min-w-[300px] outline-none" placeholder="Enter your email address" type="email">
+<button class="bg-primary text-on-primary px-10 py-4 font-bold uppercase whitespace-nowrap rounded-xl hover:bg-primary-fixed-dim transition-colors">Join Now</button>
+</div>
+</div>
+</section>
+</div>
+<div id="section-videos" class="page-section hidden">
+<!-- Hero Section: Featured Video -->
+<section class="relative w-full h-[614px] md:h-[819px] flex items-center justify-center overflow-hidden border-b-2 border-secondary">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Majestic Himalayan mountain range at sunset, casting dramatic shadows and vibrant gold, purple, and blue hues across the snow-capped peaks. The scene exudes power, endurance, and the awe-inspiring scale of nature, perfectly matching an athletic, premium aesthetic." class="w-full h-full object-cover object-center opacity-40" data-alt="Majestic Himalayan mountain range at sunset, casting dramatic shadows and vibrant gold, purple, and blue hues across the snow-capped peaks. The scene exudes power, endurance, and the awe-inspiring scale of nature, perfectly matching an athletic, premium aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXXAWnT6__KXf4jC1qZ1lKcPVGObcGBqxzCeqtCwsDahlf7x9CkEfi57xCJ8ImKY5ghKKQWvAwuo16DoVnICphgGgljy2dX944irSPTRtyxJ9W4uzLFrZw2FJCJzu_VkqcWxs_RLOfFoI-Xa2XT3RSEn1SRuMpK23ckhFppOYpIQu9XqT0oiv3Sk1EPYmw7ThIkYuysW_BV6X6KWvUYxf7SZXhmyLEAGjQUN-jFUHXsRJrxLpo5-H6tzVq09ZUzSmO_aZo2MBXrp8">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<!-- Featured Video Content -->
+<div class="relative z-10 w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop flex flex-col items-center text-center">
+<span class="text-secondary font-label-sm text-label-sm uppercase tracking-[0.2em] mb-4 bg-surface-container/80 px-4 py-1 border border-secondary/30 rounded-full backdrop-blur-sm shadow-[0_0_15px_rgba(255,202,69,0.2)]">Featured Highlights</span>
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-on-surface mb-6 uppercase tracking-tight drop-shadow-2xl">
+                    Championship <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-tertiary">Glory Recap</span>
+</h1>
+<!-- Play Button Container -->
+<button class="group relative flex items-center justify-center w-20 h-20 md:w-24 md:h-24 rounded-full bg-primary-container/80 backdrop-blur-md border border-tertiary/50 hover:border-secondary transition-all duration-300 hover:scale-105 hover:shadow-[0_0_30px_rgba(255,202,69,0.4)]">
+<span class="absolute inset-0 rounded-full bg-secondary/20 animate-ping opacity-75"></span>
+<span class="material-symbols-outlined text-4xl md:text-5xl text-on-surface group-hover:text-secondary ml-2 transition-colors" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</section>
+<!-- Video Categories Grid Section -->
+<section class="py-stack-lg md:py-margin-desktop px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto">
+<!-- Category: Match Highlights -->
+<div class="mb-stack-lg md:mb-margin-desktop">
+<div class="flex items-end justify-between border-b border-outline-variant/50 pb-4 mb-stack-lg">
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface uppercase tracking-tight">Match <span class="text-secondary">Highlights</span></h2>
+<a class="font-label-sm text-label-sm text-tertiary hover:text-secondary uppercase tracking-widest transition-colors flex items-center gap-1" href="#">
+                        View All <span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Video Card 1 -->
+<div class="group relative bg-surface-container rounded-DEFAULT border border-outline-variant/30 hover:border-secondary overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(255,202,69,0.15)] flex flex-col h-full cursor-pointer">
+<div class="relative aspect-video overflow-hidden">
+<img alt="A dynamic action shot of a cricket match under stadium lights at night. A batsman is mid-swing, kicking up dust on the pitch, surrounded by fielders in dark navy and gold uniforms. High contrast lighting creates a dramatic, athletic atmosphere." class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 opacity-80 group-hover:opacity-100" data-alt="A dynamic action shot of a cricket match under stadium lights at night. A batsman is mid-swing, kicking up dust on the pitch, surrounded by fielders in dark navy and gold uniforms. High contrast lighting creates a dramatic, athletic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVGfMM5soQZ0-sfD5EkQ3_MrAP6r5MDm1Ro05RmB2HUjO1OcD4dP5MHnaSsL1tOM0qsbmHXExJ_ceXGX0jmw_zQ66sjBVGvJMI45sYJ9ERIcO6FnRtaE7rVBxVNaeTJoT83Jb_37AHyhZqzPKeaZYcKI5t6aw1s3ERS6Ea-bWbJmI5c-1wr0SpwQ7FHAQMrUz3Kr3XDv3GdI0EctEYxKmBP9BNgzzgDvxB1N1z0YUVzx9h03YFKqqF8ADuNkgEMGJtx6Fhi35kbQE">
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-12 h-12 rounded-full bg-secondary/90 flex items-center justify-center backdrop-blur-sm shadow-lg">
+<span class="material-symbols-outlined text-on-secondary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-3 right-3 font-label-sm text-label-sm bg-surface/80 text-on-surface px-2 py-1 rounded backdrop-blur-md border border-outline-variant">12:45</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Vs. Kathmandu Kings</span>
+<h3 class="font-headline-md text-body-lg md:text-headline-md text-on-surface leading-tight mb-2 group-hover:text-tertiary transition-colors">Yaks Dominate in T20 Final Thriller</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-auto">Watch the full match highlights as the Karnali Yaks secure a definitive victory in the season finale.</p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="group relative bg-surface-container rounded-DEFAULT border border-outline-variant/30 hover:border-secondary overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(255,202,69,0.15)] flex flex-col h-full cursor-pointer">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-outline-variant">sports_cricket</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-12 h-12 rounded-full bg-secondary/90 flex items-center justify-center backdrop-blur-sm shadow-lg">
+<span class="material-symbols-outlined text-on-secondary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-3 right-3 font-label-sm text-label-sm bg-surface/80 text-on-surface px-2 py-1 rounded backdrop-blur-md border border-outline-variant">08:20</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Vs. Pokhara Rhinos</span>
+<h3 class="font-headline-md text-body-lg md:text-headline-md text-on-surface leading-tight mb-2 group-hover:text-tertiary transition-colors">Breathtaking Bowling Spell</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-auto">Key wickets and crucial overs from yesterday's tight encounter away from home.</p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="group relative bg-surface-container rounded-DEFAULT border border-outline-variant/30 hover:border-secondary overflow-hidden transition-all duration-300 hover:shadow-[0_4px_20px_rgba(255,202,69,0.15)] flex flex-col h-full cursor-pointer hidden lg:flex">
+<div class="relative aspect-video overflow-hidden">
+<div class="absolute inset-0 bg-surface-container-high flex items-center justify-center">
+<span class="material-symbols-outlined text-6xl text-outline-variant">sports_score</span>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent opacity-90"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<div class="w-12 h-12 rounded-full bg-secondary/90 flex items-center justify-center backdrop-blur-sm shadow-lg">
+<span class="material-symbols-outlined text-on-secondary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<span class="absolute bottom-3 right-3 font-label-sm text-label-sm bg-surface/80 text-on-surface px-2 py-1 rounded backdrop-blur-md border border-outline-variant">05:15</span>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider mb-2">Top Plays</span>
+<h3 class="font-headline-md text-body-lg md:text-headline-md text-on-surface leading-tight mb-2 group-hover:text-tertiary transition-colors">Catch of the Tournament</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mt-auto">A compilation of the best fielding moments from the season so far.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Bento Grid Section: Behind the Scenes & Press -->
+<div class="mb-stack-lg md:mb-margin-desktop">
+<div class="flex items-end justify-between border-b border-outline-variant/50 pb-4 mb-stack-lg">
+<h2 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface uppercase tracking-tight">Yaks <span class="text-tertiary">All-Access</span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter auto-rows-[250px]">
+<!-- Large Feature (Spans 2 cols on md) -->
+<div class="md:col-span-2 md:row-span-2 group relative rounded-DEFAULT overflow-hidden border border-outline-variant/30 hover:border-tertiary transition-all duration-300 cursor-pointer shadow-[inset_0_0_40px_rgba(0,81,117,0.3)]">
+<img alt="Inside a high-tech sports locker room, intensely lit with cool blue and stark white lights. Athletes in athletic gear are engaged in a serious tactical briefing, surrounded by modern equipment. The mood is focused, determined, and distinctly premium athletic." class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:opacity-70 transition-opacity duration-500" data-alt="Inside a high-tech sports locker room, intensely lit with cool blue and stark white lights. Athletes in athletic gear are engaged in a serious tactical briefing, surrounded by modern equipment. The mood is focused, determined, and distinctly premium athletic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ3V_89tSu02-xefFmCjJyltmo458QEliHbx_okFXNlrn0wgdFpuB3FlLw2A_3MjUbt9JZgS0HVq3f98jpRo3K7JjVvoM-FC207bsRl9fpULLSD1m7LAwuRlc_xIpO2g7oKmfxtx3J4E38HIjstZjN1kZyl1tbXqSrKh5vw3KdnSz5LdP5pYECM8S29m3x5pgw0ax94tIzFZ8g2CZhyOqqDjBJz0YgCtRDaZEAl5UY0CBCzmukeph_Oeb5p-cOGmGq37qNM6NsNTI">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="inline-block bg-primary-container text-on-primary-container font-label-sm text-label-sm uppercase px-3 py-1 rounded-full mb-3 border border-tertiary/50">Behind the Scenes</span>
+<h3 class="font-headline-lg text-headline-md md:text-headline-lg text-on-surface mb-2 uppercase tracking-tight">Locker Room: The Road to the Finals</h3>
+<p class="font-body-md text-on-surface-variant max-w-xl hidden md:block">Exclusive access to the team's preparation, strategy sessions, and raw emotion before the biggest match of the year.</p>
+</div>
+<!-- Play Indicator -->
+<div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 rounded-full bg-surface-container/50 border-2 border-tertiary flex items-center justify-center backdrop-blur-md opacity-0 group-hover:opacity-100 transition-all duration-300 scale-90 group-hover:scale-100">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<!-- Small Item 1 -->
+<div class="group relative rounded-DEFAULT overflow-hidden border border-outline-variant/30 hover:border-secondary bg-surface-container-high transition-all duration-300 cursor-pointer flex flex-col">
+<div class="relative h-32 md:h-1/2 overflow-hidden border-b border-outline-variant/30">
+<div class="absolute inset-0 bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-outline">mic</span>
+</div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-background/40 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-1">Press Conference</span>
+<h4 class="font-headline-md text-body-lg text-on-surface leading-tight group-hover:text-secondary transition-colors">Coach's Post-Match Analysis</h4>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2 block">10 mins</span>
+</div>
+</div>
+<!-- Small Item 2 -->
+<div class="group relative rounded-DEFAULT overflow-hidden border border-outline-variant/30 hover:border-secondary bg-surface-container-high transition-all duration-300 cursor-pointer flex flex-col">
+<div class="relative h-32 md:h-1/2 overflow-hidden border-b border-outline-variant/30">
+<div class="absolute inset-0 bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-outline">fitness_center</span>
+</div>
+<div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-background/40 backdrop-blur-sm">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<div class="p-4 flex flex-col justify-between flex-grow">
+<div>
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-wider block mb-1">Training Camp</span>
+<h4 class="font-headline-md text-body-lg text-on-surface leading-tight group-hover:text-secondary transition-colors">Strength &amp; Conditioning Drills</h4>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-2 block">15 mins</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<div id="section-gallery" class="page-section hidden">
+<!-- Gallery Hero Section -->
+<section class="relative w-full h-[614px] min-h-[400px] flex items-center justify-center overflow-hidden border-t-2 border-secondary">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent z-10"></div>
+<img alt="Cricket stadium at dusk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByiGmjxhV-bZfgu8vJQeFPs8evEYnK_zQ5TU0zzX1fcIdevl9J3q0u0zZFcjPM-ychC-kSIgP0-LGSZmY90d3E6Mw0imarSLOFNhVdtG32GkcdYDE5rOlo1MYWQ1cX99HNm7E-qQuPB1EdTAI2PWjHyLfZRPNHSWhYLnO5VciE66KFDVF-AFI3TnSCv-ml1DCM6WjdAE3VXnwKCVWn5nTTf3rBjKW3vuO-fA-vl5QBQ9EGw_iU1EjwoZA-vaXU1zQolV3c3oi3UK0">
+</div>
+<div class="relative z-20 text-center px-margin-mobile">
+<h1 class="font-headline-lg-mobile md:font-headline-xl text-headline-lg-mobile md:text-headline-xl text-secondary italic uppercase tracking-tighter mb-4 drop-shadow-lg">
+                MOUNTAIN MOMENTS
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface max-w-2xl mx-auto opacity-90">
+                Relive the raw power, the roaring crowds, and the elite performance of the Karnali Yaks.
+            </p>
+</div>
+</section>
+<!-- Main Gallery Content -->
+<div class="w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg">
+<!-- Category Filters -->
+<div class="flex flex-wrap justify-center gap-stack-md mb-stack-lg">
+<button class="px-6 py-2 rounded-full border border-secondary text-secondary font-label-sm text-label-sm uppercase tracking-widest bg-secondary/10 hover:bg-secondary hover:text-background transition-all duration-300">All</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all duration-300">Match Action</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all duration-300">Training Camp</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all duration-300">Fan Zone</button>
+<button class="px-6 py-2 rounded-full border border-outline text-on-surface-variant font-label-sm text-label-sm uppercase tracking-widest hover:border-secondary hover:text-secondary transition-all duration-300">Team Events</button>
+</div>
+<!-- Gallery Grid -->
+<div class="masonry-grid">
+<!-- Item 1 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<img alt="Player celebrating" class="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A dynamic, high-action photograph of a professional cricket player in a dark navy and gold uniform aggressively celebrating a crucial wicket. The athlete is caught mid-roar, muscles tense, with sweat visible on their brow. The background is a blurred, dark stadium atmosphere illuminated by harsh, angular stadium lights that cast sharp, dramatic shadows. The color palette is dominated by deep charcoal blacks, rich navy blues, and striking metallic gold accents. The mood is intense, authoritative, and victorious." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0S0aoFdQoX-ytlxBtAYzxVVuT8dmJlk6ZT5f9AFZPDcWubdcIWNtpRED2G0e1L3r8tIpD3kWKae6yNyu44N6oFF4N46qVyb8I1yrCNkEQ3GjkRxazYEacSqItQEct7N_uWrqarCxrH5DUtgOIii3jOyTFk1A6ibfbp6X6bMSyP1L-nEKJhIKG3KL_bezKV5Shr2MmQOM6sG8ENk4TgVY_nbae_xlRjJJhZO_P5n233aPFX9JR_LKshwX88SKieUc4VJPo_lllYCM">
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-primary-container/30 border border-primary-container text-on-primary-container font-label-sm text-[10px] uppercase rounded">Match Action</span>
+<p class="font-headline-md text-headline-md text-secondary">The Winning Wicket</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">vs Kathmandu Kings - Himalayan Stadium</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<img alt="Fans roaring" class="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A wide, atmospheric shot capturing a dense crowd of passionate sports fans in the stands during a night match. The fans are silhouetted against intense, smoky stadium flares glowing in vibrant sky blue and metallic gold. Flags bearing a fierce Yak emblem are waving frantically. The lighting is low-key and dramatic, emphasizing the dark, raw energy of the stadium environment. The overall aesthetic is gritty, premium, and adrenaline-fueled, adhering to a strict navy and dark blue color scheme punctured by bright highlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3itUmNbZ6B14zmeDf1yI7Y18whFSiSdx5zmcn2A8c1DzJGWUL65fQZdODUqthhnssDgtiM757leGy5BclhfUFHf0Mn2DHN8X4GKyyxoUGuQnFEpDu0-ZJ1Tge4GNWvR5Tb0Jj_uq3xC1ICaUJ2j1to_X84HAXjL71fa9FxFcXbkqIvqPnd8xdlvZbiw8J1XdQiMVRZP2ya5EbZEgY2dh04lgriMdoHJzvTZJIh-oD-hLSZPxEq7RLoDpB0pGbo37aNx5MYo1-AO0">
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-secondary/20 border border-secondary/50 text-secondary font-label-sm text-[10px] uppercase rounded">Fan Zone</span>
+<p class="font-headline-md text-headline-md text-secondary">The Yak Pack Roars</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Derby Night - Sector 4</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<img alt="Batsman swinging" class="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A striking close-up action shot of a cricket batsman mid-swing, captured with crisp, hard-edged clarity. The player wears a premium matte navy helmet with a shiny metallic gold visor and logo. The bat is slicing through the air, frozen in time. The background is completely swallowed in dark, inky shadows, drawing all focus to the brightly lit, tense form of the athlete. The lighting is cinematic, utilizing a stark contrast between deep blacks and brilliant white stadium spotlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZ1v0-ll5kR2AK_wtZPZ_ExIaIPnHCzGhZFw91LtU9XpyvyZ0h_OheFW4d_0s81rnEgt8PKjiEX-zMGB75skV7YWL2RTPDuuwVh7lSHag6XSi7yHY4TB13p7rx8mLP27VtUYeh3lnabApxMw9-DOKY9jKGDvlbkjG3n55tyD_o8HEymWg65aT9Kyg8sFjdaEymj60IxCQjzNAafMTD6fUupilqafzfnGNisYWyfCNkKI-O1AjW_JPYWxsWptPluNXx8YOnbLhWkA0">
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-primary-container/30 border border-primary-container text-on-primary-container font-label-sm text-[10px] uppercase rounded">Match Action</span>
+<p class="font-headline-md text-headline-md text-secondary">Maximum Power</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Final Over - Himalayan Stadium</p>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<div class="w-full h-64 bg-surface-container-high flex items-center justify-center opacity-90 group-hover:opacity-100 transition-all duration-300 relative">
+<!-- Placeholder for missing image demonstrating gradient texture -->
+<div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-surface-variant via-surface to-background opacity-50"></div>
+<span class="material-symbols-outlined text-outline-variant text-6xl relative z-10" data-icon="fitness_center" data-weight="fill">fitness_center</span>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-tertiary-container/50 border border-tertiary-container text-tertiary font-label-sm text-[10px] uppercase rounded">Training Camp</span>
+<p class="font-headline-md text-headline-md text-secondary">High Altitude Conditioning</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Base Camp Facility</p>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<img alt="Team huddle" class="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A moody, intimate photograph of a professional cricket team gathered in a tight huddle on the field before a match. The players are clad in sharp, dark navy athletic gear with distinct gold trim. Shot from a low angle, conveying authority and unity. The sky above is a brooding, deep indigo twilight. Soft, atmospheric lighting catches the sweat and determination on their faces. The image exudes a strong sense of elite brotherhood, discipline, and high-performance focus within a dark mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDk4T8YZd2JeODrpib8s081pesob99TUKicdAss0zjymxXom4myugE4JLC7QH_DXDAF3_vumwKKt1Be7CVz82hQsH4uvkk8xudl1ZK6dN8oEKQq2YjOAfYtV8Sebw0jTNZqyJAnlX9GlvoUWMToa3-CsA1mW3wHtJqu8KajFtdlB5sA_ITOLe-ctvByRCPuB5s78cK4koEymdQdQHm8Au7CA4qeLGo8RDFmFecjikxvkDm1bpHNwHNsqMwc46mY1fewPSXruJ_n4FY">
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-primary-container/30 border border-primary-container text-on-primary-container font-label-sm text-[10px] uppercase rounded">Team Events</span>
+<p class="font-headline-md text-headline-md text-secondary">Brotherhood</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Pre-match Ritual</p>
+</div>
+</div>
+<!-- Item 6 -->
+<div class="masonry-item relative group overflow-hidden rounded border border-surface-variant bg-surface-container transition-all duration-300 elite-glow cursor-pointer">
+<img alt="Stadium lights" class="w-full h-auto object-cover opacity-90 group-hover:opacity-100 transition-opacity duration-300 group-hover:scale-105" data-alt="A minimalist, highly architectural shot of massive, towering stadium floodlights against an ink-black night sky. The complex geometry of the steel truss structures is silhouetted against the blinding, pristine white light emitting from the halogen bulbs. A faint, glowing halo surrounds the lights, with subtle lens flares adding cinematic depth. The image is hyper-clean, employing a strict monochromatic palette of deep space navy and bright white, communicating a sense of premium infrastructure and elite staging." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOm6XqvBtt3igCSbWTxpUdiBo5UABBumjsKbqRsDWAntBeRc7fz5vgFgTEd4yh5t11i907EpGHoSe4SlJCJLmFKYk1Brk-x8m4GgH0UO6S9hgMQtbIK6B-tK4XAvRJ4AK_72vDMsxOimwHPKcuyrPMKh9wD5JG0WOjVGTQhYDiDsskH0zCIaz247MOFRs4dXVP672ofr_dZhPtymOuN-gbe469nKigZqdi_94OTunqK0wk2DFfowL8lmCBLsSiGodGJdQ8xb5Vbb8">
+<div class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-background via-background/80 to-transparent translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+<span class="inline-block px-2 py-1 mb-2 bg-outline-variant/50 border border-outline-variant text-on-surface font-label-sm text-[10px] uppercase rounded">Venue</span>
+<p class="font-headline-md text-headline-md text-secondary">Lights On</p>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mt-1">Himalayan Stadium Architecture</p>
+</div>
+</div>
+</div>
+<!-- Load More Button -->
+<div class="mt-stack-lg flex justify-center">
+<button class="bg-surface-container border border-outline hover:border-secondary text-on-surface font-label-sm text-label-sm uppercase tracking-widest px-8 py-3 rounded transition-all duration-300 elite-glow flex items-center gap-2">
+                Load More <span class="material-symbols-outlined text-sm" data-icon="expand_more">expand_more</span>
+</button>
+</div>
+</div>
+</div><!-- end gallery content wrapper -->
+</main>
+
+<!-- Footer (Unified) -->
+<footer class="bg-surface-dim border-t-4 border-secondary-container">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-20 max-w-container-max mx-auto">
+        <div class="col-span-1 md:col-span-1">
+            <div onclick="showSection('home')" class="font-headline-lg text-headline-lg font-black text-secondary mb-6 cursor-pointer">KARNALI YAKS</div>
+            <p class="text-outline font-body-md mb-8">Elevating Nepalese cricket to new heights. Born from the mountains, destined for glory.</p>
+            <div class="flex space-x-4">
+                <a class="w-10 h-10 border border-outline rounded-full flex items-center justify-center hover:bg-secondary hover:border-secondary hover:text-on-secondary transition-all" href="https://www.facebook.com/KarnaliYaksofficial/" target="_blank">
+                    <span class="material-symbols-outlined text-[20px]">public</span>
+                </a>
+                <a class="w-10 h-10 border border-outline rounded-full flex items-center justify-center hover:bg-secondary hover:border-secondary hover:text-on-secondary transition-all" href="https://www.youtube.com/@KarnaliYaks" target="_blank">
+                    <span class="material-symbols-outlined text-[20px]">movie</span>
+                </a>
+                <a class="w-10 h-10 border border-outline rounded-full flex items-center justify-center hover:bg-secondary hover:border-secondary hover:text-on-secondary transition-all" href="https://www.instagram.com/karnaliyaks/" target="_blank">
+                    <span class="material-symbols-outlined text-[20px]">photo_camera</span>
+                </a>
+            </div>
+        </div>
+        <div>
+            <h4 class="font-label-sm text-secondary uppercase mb-6">Quick Links</h4>
+            <ul class="space-y-4 font-body-md">
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('home')">Sponsors</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('home')">Privacy Policy</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('home')">Terms of Service</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('home')">Contact Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-label-sm text-secondary uppercase mb-6">Explore</h4>
+            <ul class="space-y-4 font-body-md">
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('squad')">Squad & Roster</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('shop')">Fan Shop</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('gallery')">Photo Gallery</a></li>
+                <li><a class="text-outline hover:text-on-surface transition-colors cursor-pointer" onclick="showSection('matches')">Match Tickets</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4 class="font-label-sm text-secondary uppercase mb-6">Newsletter</h4>
+            <p class="text-outline text-[14px] mb-4">Get the latest team news and exclusive offers delivered to your inbox.</p>
+            <form class="flex flex-col space-y-4" onsubmit="event.preventDefault(); showPlayerNotice('Newsletter Subscriber');">
+                <input class="bg-surface-container border-outline-variant text-on-surface px-4 py-3 focus:border-secondary focus:ring-0 skew-x-box" placeholder="Email Address" type="email" required>
+                <button type="submit" class="bg-secondary text-on-secondary font-bold uppercase py-3 skew-x-box hover:bg-secondary-fixed transition-all">
+                    <span class="inline-block skew-x-reverse">Subscribe</span>
+                </button>
+            </form>
+        </div>
+    </div>
+    <div class="border-t border-outline-variant/20 py-8 px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center">
+        <p class="text-outline text-[12px]">© 2024 Karnali Yaks. All Rights Reserved. Peak Performance, Mountain Grit.</p>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+            <span class="text-secondary font-bold text-[12px]">PEAK EXCELLENCE</span>
+            <span class="text-outline text-[12px]">|</span>
+            <span class="text-secondary font-bold text-[12px]">MOUNTAIN STRENGTH</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Parallax effect on hero image (Home section)
+    window.addEventListener('scroll', () => {
+        const scrolled = window.pageYOffset;
+        const heroImg = document.querySelector('#section-home section img');
+        if (heroImg) {
+            heroImg.style.transform = `translateY(${scrolled * 0.4}px) scale(${1 + scrolled * 0.0002})`;
+        }
+    });
+
+    // Mobile menu toggle
+    function toggleMobileMenu() {
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.remove('hidden');
+        } else {
+            mobileMenu.classList.add('hidden');
+        }
+    }
+
+    // Dynamic section switching
+    function showSection(sectionId) {
+        // Hide all sections
+        document.querySelectorAll('.page-section').forEach(section => {
+            section.classList.add('hidden');
+        });
+        
+        // Show selected section
+        const targetSection = document.getElementById('section-' + sectionId);
+        if (targetSection) {
+            targetSection.classList.remove('hidden');
+        }
+        
+        // Update Desktop Nav Links
+        document.querySelectorAll('.nav-link').forEach(link => {
+            if (link.getAttribute('data-section') === sectionId) {
+                link.className = "nav-link font-label-sm uppercase text-secondary border-b-2 border-secondary pb-1 cursor-pointer";
+            } else {
+                link.className = "nav-link font-label-sm uppercase text-on-surface hover:text-secondary transition-colors duration-300 cursor-pointer";
+            }
+        });
+        
+        // Update Mobile Nav Links
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            if (link.getAttribute('data-section') === sectionId) {
+                link.className = "mobile-nav-link text-xl font-label-sm uppercase text-secondary cursor-pointer";
+            } else {
+                link.className = "mobile-nav-link text-xl font-label-sm uppercase text-on-surface cursor-pointer";
+            }
+        });
+        
+        // Close Mobile Menu if open
+        document.getElementById('mobile-menu').classList.add('hidden');
+        
+        // Smooth scroll to top of the page
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Player Notice Toast (for non-Sompal player cards or other notifications)
+    function showPlayerNotice(playerName) {
+        const toast = document.getElementById('notice-toast');
+        const toastText = document.getElementById('notice-toast-text');
+        
+        if (playerName === 'Newsletter Subscriber') {
+            toastText.innerText = "Thank you for subscribing to the Karnali Yaks newsletter! You will receive elite updates.";
+        } else {
+            toastText.innerText = `Detailed profile for ${playerName} is currently being compiled. Explore Sompal Kami's profile for the active demo!`;
+        }
+        
+        toast.classList.remove('hidden');
+        
+        // Auto-close after 5 seconds
+        setTimeout(() => {
+            closeNotice();
+        }, 5000);
+    }
+
+    function closeNotice() {
+        document.getElementById('notice-toast').classList.add('hidden');
+    }
+
+    // Additional Javascript from pages
+    // Simple parallax on scroll
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroImg = document.querySelector('section img');
+            if (heroImg) {
+                heroImg.style.transform = `translateY(${scrolled * 0.4}px) scale(${1 + scrolled * 0.0002})`;
+            }
+        });
+const filters = document.querySelectorAll('.font-label-sm.border-secondary');
+        filters.forEach(filter => {
+            filter.addEventListener('click', () => {
+                filters.forEach(f => {
+                    f.classList.remove('active-filter');
+                    f.classList.add('text-secondary');
+                });
+                filter.classList.add('active-filter');
+                filter.classList.remove('text-secondary');
+            });
+        });
+// Tab switching logic (Atmospheric/Visual only for this demo)
+        const tabs = document.querySelectorAll('button[class*="headline-md"]');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => {
+                    t.classList.remove('text-secondary', 'border-b-4', 'border-secondary');
+                    t.classList.add('text-outline');
+                });
+                tab.classList.add('text-secondary', 'border-b-4', 'border-secondary');
+                tab.classList.remove('text-outline');
+            });
+        });
+
+        // Hover effect for match cards
+        const matchCards = document.querySelectorAll('.bg-surface-container-low');
+        matchCards.forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-6px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+// Simple cart interaction
+        document.querySelectorAll('button').forEach(btn => {
+            if (btn.innerText.includes('Add to Cart')) {
+                btn.addEventListener('click', () => {
+                    const originalText = btn.innerHTML;
+                    btn.innerText = 'Added!';
+                    btn.classList.add('bg-green-600', 'text-white');
+                    setTimeout(() => {
+                        btn.innerHTML = originalText;
+                        btn.classList.remove('bg-green-600', 'text-white');
+                    }, 1500);
+                });
+            }
+        });
+// Header scroll behavior
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 20) {
+                header.classList.add('backdrop-blur-xl', 'bg-surface-dim/90');
+            } else {
+                header.classList.remove('backdrop-blur-xl', 'bg-surface-dim/90');
+            }
+        });
+</script>
+</body>
+</html>
